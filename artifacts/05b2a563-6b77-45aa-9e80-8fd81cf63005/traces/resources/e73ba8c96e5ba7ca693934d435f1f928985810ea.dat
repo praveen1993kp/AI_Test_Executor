@@ -1,0 +1,12 @@
+<!-- Begin Screen component://opentaps-common/widget/screens/common/CommonScreens.xml#javascriptUiLabels.js -->
+<!-- Begin Template component://opentaps-common/webapp/js/javascriptUiLabels.js.ftl -->
+if (! uiLabelMap) var uiLabelMap = {};
+if (! configProperties) var configProperties = {};
+
+configProperties.bgColor = parent.bgColor ? parent.bgColor : '000099'; // Inherited from the header FTL
+
+
+uiLabelMap.OpentapsAccept = 'Accept';
+
+<!-- End Template component://opentaps-common/webapp/js/javascriptUiLabels.js.ftl -->
+<!-- End Screen component://opentaps-common/widget/screens/common/CommonScreens.xml#javascriptUiLabels.js -->

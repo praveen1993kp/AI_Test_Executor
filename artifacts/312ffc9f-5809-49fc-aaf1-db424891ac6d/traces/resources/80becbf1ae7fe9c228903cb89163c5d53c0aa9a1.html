@@ -1,0 +1,31 @@
+
+
+
+
+
+
+    <div class="navigationBar">  <span class="pageNumber">Page 1/1</span>
+    <input type="button" class="paginationButton paginationFirstPage" value="" title="First Page" onClick="opentaps.getFirstPage('pendingOutboundEmails','crmsfa')"/>
+    <input type="button" class="paginationButton paginationPreviousPage" value="" title="Previous Page" onClick="opentaps.getPreviousPage('pendingOutboundEmails','crmsfa')"/>
+    <input type="button" class="paginationButton paginationShrinkPage" value="" title="Less records per page" onClick="opentaps.changePaginationViewSize('pendingOutboundEmails','crmsfa',-5)"/>
+    <input type="button" class="paginationButton paginationGrowPage" value="" title="More records per page" onClick="opentaps.changePaginationViewSize('pendingOutboundEmails','crmsfa',5)"/>
+    <input type="button" class="paginationButton paginationNextPage" value="" title="Next Page" onClick="opentaps.getNextPage('pendingOutboundEmails','crmsfa')"/>
+    <input type="button" class="paginationButton paginationLastPage" value="" title="Last Page" onClick="opentaps.getLastPage('pendingOutboundEmails','crmsfa')"/>
+  <input type="button" class="paginationButton paginationToggleViewAll" value="" title="Toggle View All" onClick="opentaps.togglePaginationViewAll('pendingOutboundEmails','crmsfa')"/>
+</div>
+  <table class="listTable">
+    <tr class="listTableHeader">
+    <td class="">  <a href="javascript:opentaps.changePaginationOrder('pendingOutboundEmails','crmsfa', 'datetimeEnded', '')" class="orderByHeaderLink">Date</a>
+</td>
+    <td class="">  <a href="javascript:opentaps.changePaginationOrder('pendingOutboundEmails','crmsfa', 'partyFromName', '')" class="orderByHeaderLink">From</a>
+</td>
+    <td class="">  <a href="javascript:opentaps.changePaginationOrder('pendingOutboundEmails','crmsfa', 'partyToName', '')" class="orderByHeaderLink">To</a>
+</td>
+    <td class="">  <a href="javascript:opentaps.changePaginationOrder('pendingOutboundEmails','crmsfa', 'subject', '')" class="orderByHeaderLink">Subject</a>
+</td>
+    <td class="">  Associations
+</td>
+      <td>&nbsp;</td> 
+    </tr>
+
+      </table>

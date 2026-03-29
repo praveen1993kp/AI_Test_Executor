@@ -1,0 +1,14 @@
+{"version":8,"type":"context-options","origin":"library","browserName":"chromium","playwrightVersion":"1.59.0-alpha-1771104257000","options":{"channel":"chrome","ignoreAllDefaultArgs":false,"ignoreDefaultArgs":["--disable-extensions"],"assistantMode":true,"handleSIGINT":false,"handleSIGTERM":false,"timeout":180000,"headless":false,"tracesDir":"D:\\Praveen\\AI Course - Intermediate\\Week 9 - Playwright MCP\\No Code Agent\\no-code\\no-code\\artifacts\\13c4ebe3-748c-4b4d-baed-e15fa95a1798\\traces","chromiumSandbox":true,"cdpPort":52582,"noDefaultViewport":false,"viewport":{"width":1280,"height":720},"recordVideo":{"dir":"D:\\Praveen\\AI Course - Intermediate\\Week 9 - Playwright MCP\\No Code Agent\\no-code\\no-code\\artifacts\\13c4ebe3-748c-4b4d-baed-e15fa95a1798\\videos","size":{"width":1280,"height":720}},"selectorEngines":[],"userDataDir":"C:\\Users\\Sahana Praveen\\AppData\\Local\\ms-playwright\\mcp-chrome","acceptDownloads":"accept"},"platform":"win32","wallTime":1774802092836,"monotonicTime":80918.465,"sdkLanguage":"javascript","testIdAttributeName":"data-testid","contextId":"browser-context@1dd5e8e7142840083258c7d64dad3385","channel":"chrome"}
+{"type":"before","callId":"call@91","startTime":80921.906,"class":"Page","method":"requests","params":{},"pageId":"page@1d269f4344ae58d99f71213a957ae942"}
+{"type":"after","callId":"call@91","endTime":80922.268,"result":{"requests":[]}}
+{"type":"before","callId":"call@95","startTime":81021.896,"class":"Page","method":"consoleMessages","params":{},"pageId":"page@1d269f4344ae58d99f71213a957ae942"}
+{"type":"after","callId":"call@95","endTime":81022.23,"result":{"messages":[]}}
+{"type":"before","callId":"call@97","startTime":81023.607,"class":"Page","method":"pageErrors","params":{},"pageId":"page@1d269f4344ae58d99f71213a957ae942"}
+{"type":"after","callId":"call@97","endTime":81023.844,"result":{"errors":[]}}
+{"type":"screencast-frame","pageId":"page@1d269f4344ae58d99f71213a957ae942","sha1":"page@1d269f4344ae58d99f71213a957ae942-1774802093181.jpeg","width":1280,"height":720,"timestamp":81262.979,"frameSwapWallTime":1774802093161.998}
+{"type":"screencast-frame","pageId":"page@1d269f4344ae58d99f71213a957ae942","sha1":"page@1d269f4344ae58d99f71213a957ae942-1774802093281.jpeg","width":1280,"height":720,"timestamp":81363.573,"frameSwapWallTime":1774802093267.7578}
+{"type":"before","callId":"call@101","startTime":82543.993,"class":"Page","method":"consoleMessages","params":{},"pageId":"page@1d269f4344ae58d99f71213a957ae942"}
+{"type":"after","callId":"call@101","endTime":82544.724,"result":{"messages":[]}}
+{"type":"before","callId":"call@103","startTime":82546.171,"class":"Page","method":"pageErrors","params":{},"pageId":"page@1d269f4344ae58d99f71213a957ae942"}
+{"type":"after","callId":"call@103","endTime":82546.359,"result":{"errors":[]}}
+{"type":"event","time":83632.813,"class":"BrowserContext","method":"pageClosed","params":{"pageId":"page@1d269f4344ae58d99f71213a957ae942"}}

@@ -1,0 +1,433 @@
+function org_opentaps_gwt_common_webapp_webapp(){
+  var $wnd_0 = window, $doc_0 = document, $stats = $wnd_0.__gwtStatsEvent?function(a){
+    return $wnd_0.__gwtStatsEvent(a);
+  }
+  :null, $sessionId_0 = $wnd_0.__gwtStatsSessionId?$wnd_0.__gwtStatsSessionId:null, scriptsDone, loadDone, bodyDone, base = '', metaProps = {}, values = [], providers = [], answers = [], softPermutationId = 0, onLoadErrorFunc, propertyErrorFunc;
+  $stats && $stats({moduleName:'org.opentaps.gwt.common.webapp.webapp', sessionId:$sessionId_0, subSystem:'startup', evtGroup:'bootstrap', millis:(new Date).getTime(), type:'begin'});
+  if (!$wnd_0.__gwt_stylesLoaded) {
+    $wnd_0.__gwt_stylesLoaded = {};
+  }
+  if (!$wnd_0.__gwt_scriptsLoaded) {
+    $wnd_0.__gwt_scriptsLoaded = {};
+  }
+  function isHostedMode(){
+    var result = false;
+    try {
+      var query = $wnd_0.location.search;
+      return (query.indexOf('gwt.codesvr=') != -1 || (query.indexOf('gwt.hosted=') != -1 || $wnd_0.external && $wnd_0.external.gwtOnLoad)) && query.indexOf('gwt.hybrid') == -1;
+    }
+     catch (e) {
+    }
+    isHostedMode = function(){
+      return result;
+    }
+    ;
+    return result;
+  }
+
+  function maybeStartModule(){
+    if (scriptsDone && loadDone) {
+      var iframe = $doc_0.getElementById('org.opentaps.gwt.common.webapp.webapp');
+      var frameWnd = iframe.contentWindow;
+      if (isHostedMode()) {
+        frameWnd.__gwt_getProperty = function(name_0){
+          return computePropValue(name_0);
+        }
+        ;
+      }
+      org_opentaps_gwt_common_webapp_webapp = null;
+      frameWnd.gwtOnLoad(onLoadErrorFunc, 'org.opentaps.gwt.common.webapp.webapp', base, softPermutationId);
+      $stats && $stats({moduleName:'org.opentaps.gwt.common.webapp.webapp', sessionId:$sessionId_0, subSystem:'startup', evtGroup:'moduleStartup', millis:(new Date).getTime(), type:'end'});
+    }
+  }
+
+  function computeScriptBase(){
+    if (metaProps['baseUrl']) {
+      base = metaProps['baseUrl'];
+      return base;
+    }
+    var thisScript;
+    var scriptTags = $doc_0.getElementsByTagName('script');
+    for (var i = 0; i < scriptTags.length; ++i) {
+      if (scriptTags[i].src.indexOf('org.opentaps.gwt.common.webapp.webapp.nocache.js') != -1) {
+        thisScript = scriptTags[i];
+      }
+    }
+    if (!thisScript) {
+      var markerId = '__gwt_marker_org.opentaps.gwt.common.webapp.webapp';
+      var markerScript;
+      $doc_0.write('<script id="' + markerId + '"><\/script>');
+      markerScript = $doc_0.getElementById(markerId);
+      thisScript = markerScript && markerScript.previousSibling;
+      while (thisScript && thisScript.tagName != 'SCRIPT') {
+        thisScript = thisScript.previousSibling;
+      }
+    }
+    function getDirectoryOfFile(path){
+      var hashIndex = path.lastIndexOf('#');
+      if (hashIndex == -1) {
+        hashIndex = path.length;
+      }
+      var queryIndex = path.indexOf('?');
+      if (queryIndex == -1) {
+        queryIndex = path.length;
+      }
+      var slashIndex = path.lastIndexOf('/', Math.min(queryIndex, hashIndex));
+      return slashIndex >= 0?path.substring(0, slashIndex + 1):'';
+    }
+
+    ;
+    if (thisScript && thisScript.src) {
+      base = getDirectoryOfFile(thisScript.src);
+    }
+    if (base == '') {
+      var baseElements = $doc_0.getElementsByTagName('base');
+      if (baseElements.length > 0) {
+        base = baseElements[baseElements.length - 1].href;
+      }
+       else {
+        base = getDirectoryOfFile($doc_0.location.href);
+      }
+    }
+     else if (base.match(/^\w+:\/\//)) {
+    }
+     else {
+      var img = $doc_0.createElement('img');
+      img.src = base + 'clear.cache.gif';
+      base = getDirectoryOfFile(img.src);
+    }
+    if (markerScript) {
+      markerScript.parentNode.removeChild(markerScript);
+    }
+    return base;
+  }
+
+  function processMetas(){
+    var metas = document.getElementsByTagName('meta');
+    for (var i = 0, n = metas.length; i < n; ++i) {
+      var meta = metas[i], name_0 = meta.getAttribute('name'), content_0;
+      if (name_0) {
+        name_0 = name_0.replace('org.opentaps.gwt.common.webapp.webapp::', '');
+        if (name_0.indexOf('::') >= 0) {
+          continue;
+        }
+        if (name_0 == 'gwt:property') {
+          content_0 = meta.getAttribute('content');
+          if (content_0) {
+            var value, eq = content_0.indexOf('=');
+            if (eq >= 0) {
+              name_0 = content_0.substring(0, eq);
+              value = content_0.substring(eq + 1);
+            }
+             else {
+              name_0 = content_0;
+              value = '';
+            }
+            metaProps[name_0] = value;
+          }
+        }
+         else if (name_0 == 'gwt:onPropertyErrorFn') {
+          content_0 = meta.getAttribute('content');
+          if (content_0) {
+            try {
+              propertyErrorFunc = eval(content_0);
+            }
+             catch (e) {
+              alert('Bad handler "' + content_0 + '" for "gwt:onPropertyErrorFn"');
+            }
+          }
+        }
+         else if (name_0 == 'gwt:onLoadErrorFn') {
+          content_0 = meta.getAttribute('content');
+          if (content_0) {
+            try {
+              onLoadErrorFunc = eval(content_0);
+            }
+             catch (e) {
+              alert('Bad handler "' + content_0 + '" for "gwt:onLoadErrorFn"');
+            }
+          }
+        }
+      }
+    }
+  }
+
+  function __gwt_isKnownPropertyValue(propName, propValue){
+    return propValue in values[propName];
+  }
+
+  function __gwt_getMetaProperty(name_0){
+    var value = metaProps[name_0];
+    return value == null?null:value;
+  }
+
+  function unflattenKeylistIntoAnswers(propValArray, value){
+    var answer = answers;
+    for (var i = 0, n = propValArray.length - 1; i < n; ++i) {
+      answer = answer[propValArray[i]] || (answer[propValArray[i]] = []);
+    }
+    answer[propValArray[n]] = value;
+  }
+
+  function computePropValue(propName){
+    var value = providers[propName](), allowedValuesMap = values[propName];
+    if (value in allowedValuesMap) {
+      return value;
+    }
+    var allowedValuesList = [];
+    for (var k in allowedValuesMap) {
+      allowedValuesList[allowedValuesMap[k]] = k;
+    }
+    if (propertyErrorFunc) {
+      propertyErrorFunc(propName, allowedValuesList, value);
+    }
+    throw null;
+  }
+
+  var frameInjected;
+  function maybeInjectFrame(){
+    if (!frameInjected) {
+      frameInjected = true;
+      var iframe = $doc_0.createElement('iframe');
+      iframe.src = "javascript:''";
+      iframe.id = 'org.opentaps.gwt.common.webapp.webapp';
+      iframe.style.cssText = 'position:absolute;width:0;height:0;border:none';
+      iframe.tabIndex = -1;
+      $doc_0.body.appendChild(iframe);
+      $stats && $stats({moduleName:'org.opentaps.gwt.common.webapp.webapp', sessionId:$sessionId_0, subSystem:'startup', evtGroup:'moduleStartup', millis:(new Date).getTime(), type:'moduleRequested'});
+      iframe.contentWindow.location.replace(base + initialHtml);
+    }
+  }
+
+  providers['locale'] = function(){
+    try {
+      var locale;
+      var defaultLocale = 'default' || 'default';
+      if (locale == null) {
+        var args = location.search;
+        var startLang = args.indexOf('locale=');
+        if (startLang >= 0) {
+          var language = args.substring(startLang);
+          var begin = language.indexOf('=') + 1;
+          var end = language.indexOf('&');
+          if (end == -1) {
+            end = language.length;
+          }
+          locale = language.substring(begin, end);
+        }
+      }
+      if (locale == null) {
+        locale = __gwt_getMetaProperty('locale');
+      }
+      if (locale == null) {
+        locale = $wnd_0['__gwt_Locale'];
+      }
+       else {
+        $wnd_0['__gwt_Locale'] = locale || defaultLocale;
+      }
+      if (locale == null) {
+        return defaultLocale;
+      }
+      while (!__gwt_isKnownPropertyValue('locale', locale)) {
+        var lastIndex = locale.lastIndexOf('_');
+        if (lastIndex == -1) {
+          locale = defaultLocale;
+          break;
+        }
+         else {
+          locale = locale.substring(0, lastIndex);
+        }
+      }
+      return locale;
+    }
+     catch (e) {
+      alert('Unexpected exception in locale detection, using default: ' + e);
+      return 'default';
+    }
+  }
+  ;
+  values['locale'] = {bg:0, 'default':1, en:2, es:3, fr:4, it:5, nl:6, pt:7, ru:8, zh:9};
+  providers['user.agent'] = function(){
+    var ua = navigator.userAgent.toLowerCase();
+    var makeVersion = function(result){
+      return parseInt(result[1]) * 1000 + parseInt(result[2]);
+    }
+    ;
+    if (ua.indexOf('opera') != -1) {
+      return 'opera';
+    }
+     else if (ua.indexOf('webkit') != -1) {
+      return 'safari';
+    }
+     else if (ua.indexOf('msie') != -1) {
+      if (document.documentMode >= 8) {
+        return 'ie8';
+      }
+       else {
+        var result_0 = /msie ([0-9]+)\.([0-9]+)/.exec(ua);
+        if (result_0 && result_0.length == 3) {
+          var v = makeVersion(result_0);
+          if (v >= 6000) {
+            return 'ie6';
+          }
+        }
+      }
+    }
+     else if (ua.indexOf('gecko') != -1) {
+      var result_0 = /rv:([0-9]+)\.([0-9]+)/.exec(ua);
+      if (result_0 && result_0.length == 3) {
+        if (makeVersion(result_0) >= 1008)
+          return 'gecko1_8';
+      }
+      return 'gecko';
+    }
+    return 'unknown';
+  }
+  ;
+  values['user.agent'] = {gecko:0, gecko1_8:1, ie6:2, ie8:3, opera:4, safari:5};
+  org_opentaps_gwt_common_webapp_webapp.onScriptLoad = function(){
+    if (frameInjected) {
+      loadDone = true;
+      maybeStartModule();
+    }
+  }
+  ;
+  org_opentaps_gwt_common_webapp_webapp.onInjectionDone = function(){
+    scriptsDone = true;
+    $stats && $stats({moduleName:'org.opentaps.gwt.common.webapp.webapp', sessionId:$sessionId_0, subSystem:'startup', evtGroup:'loadExternalRefs', millis:(new Date).getTime(), type:'end'});
+    maybeStartModule();
+  }
+  ;
+  processMetas();
+  computeScriptBase();
+  var strongName;
+  var initialHtml;
+  if (isHostedMode()) {
+    if ($wnd_0.external && ($wnd_0.external.initModule && $wnd_0.external.initModule('org.opentaps.gwt.common.webapp.webapp'))) {
+      $wnd_0.location.reload();
+      return;
+    }
+    initialHtml = 'hosted.html?org_opentaps_gwt_common_webapp_webapp';
+    strongName = '';
+  }
+  $stats && $stats({moduleName:'org.opentaps.gwt.common.webapp.webapp', sessionId:$sessionId_0, subSystem:'startup', evtGroup:'bootstrap', millis:(new Date).getTime(), type:'selectingPermutation'});
+  if (!isHostedMode()) {
+    try {
+      unflattenKeylistIntoAnswers(['es', 'opera'], '02092A2B0C7FD7FD1B7DE8516B8A9956');
+      unflattenKeylistIntoAnswers(['zh', 'safari'], '03A11B469075093793F1F9558C1CFBA7');
+      unflattenKeylistIntoAnswers(['ru', 'opera'], '05D47D98B64D58FC45AAEDD878B66B24');
+      unflattenKeylistIntoAnswers(['nl', 'safari'], '0624FB2ECC5B8A6DC6CCA2F1C2B223A5');
+      unflattenKeylistIntoAnswers(['bg', 'safari'], '0902785299B73C9A98163DF9474BA044');
+      unflattenKeylistIntoAnswers(['en', 'gecko'], '1AFEA11BE3DC6ACFE706C22A275558C5');
+      unflattenKeylistIntoAnswers(['it', 'gecko1_8'], '1D01DCAB25D4512860F478E9663D054D');
+      unflattenKeylistIntoAnswers(['es', 'gecko1_8'], '271ADAED8014E86BD70DB193AF4EE59B');
+      unflattenKeylistIntoAnswers(['bg', 'ie6'], '2978C4480C2F307B5D2840D6BF9986DE');
+      unflattenKeylistIntoAnswers(['es', 'ie6'], '2E55F11DBBDDFB00D492229019A143A1');
+      unflattenKeylistIntoAnswers(['pt', 'opera'], '2EB295AE75B382FD989690D4A1877562');
+      unflattenKeylistIntoAnswers(['default', 'opera'], '3749090B2D85072A253EDD71CC37577C');
+      unflattenKeylistIntoAnswers(['it', 'gecko'], '3C8A6A06B43D418518AEF62C04E7E7F3');
+      unflattenKeylistIntoAnswers(['nl', 'gecko'], '3FF2DDA19D0400B73C6A3C8C3F627AB3');
+      unflattenKeylistIntoAnswers(['es', 'gecko'], '44B7D55082D55C54318B45CA5FCC8A36');
+      unflattenKeylistIntoAnswers(['en', 'gecko1_8'], '52479CB07206D931A2F4648EACB60693');
+      unflattenKeylistIntoAnswers(['default', 'ie6'], '5917BA00D449221BC032F97A12B6D9F1');
+      unflattenKeylistIntoAnswers(['ru', 'gecko1_8'], '5B15D08937E07B003AB29D993BAFFCA4');
+      unflattenKeylistIntoAnswers(['zh', 'opera'], '5C886EF9DAB149346798F7C074DCC0FA');
+      unflattenKeylistIntoAnswers(['zh', 'ie6'], '64176B0E6D42BB524CCA30CF2E898F88');
+      unflattenKeylistIntoAnswers(['fr', 'gecko1_8'], '6C29A3EA5ED1BCD9DCC0AEB6055CA262');
+      unflattenKeylistIntoAnswers(['it', 'safari'], '7752C3EBE51BE9077A3A09601E31FCBD');
+      unflattenKeylistIntoAnswers(['en', 'ie6'], '86874ADEA022F1E8E86D116260E08EC7');
+      unflattenKeylistIntoAnswers(['fr', 'safari'], '868F141902743E88CC564FC17DBE0AF0');
+      unflattenKeylistIntoAnswers(['bg', 'gecko'], '87F6E363A707E7B03CCBA5B9817F1BF1');
+      unflattenKeylistIntoAnswers(['nl', 'ie6'], '96C703EC2963DD45B40089A94970C6E5');
+      unflattenKeylistIntoAnswers(['ru', 'ie6'], '97C50DE8BF4A7AC00D591D07907927BD');
+      unflattenKeylistIntoAnswers(['fr', 'gecko'], '9AB1DE14804B74F078AF11D25571945C');
+      unflattenKeylistIntoAnswers(['bg', 'opera'], '9AECFCA314681368ED4E37FB2DE1984A');
+      unflattenKeylistIntoAnswers(['es', 'safari'], '9BF5355FB77278F934F57901045FBADD');
+      unflattenKeylistIntoAnswers(['ru', 'safari'], '9F74A043D7DE80A83059A22275A8EFC2');
+      unflattenKeylistIntoAnswers(['fr', 'opera'], 'A0919EFA622AB1C79C077D3A352E65BD');
+      unflattenKeylistIntoAnswers(['nl', 'opera'], 'A24C01AA37D8A6BC67B787FDE68FE5BF');
+      unflattenKeylistIntoAnswers(['pt', 'gecko'], 'A86453214040E20FD2207A2E06D3B598');
+      unflattenKeylistIntoAnswers(['pt', 'safari'], 'B0DF4484B5B7BD14843C90CC481995B8');
+      unflattenKeylistIntoAnswers(['en', 'safari'], 'B2CBC4345DDC47431E8D1A2D27AFB68E');
+      unflattenKeylistIntoAnswers(['pt', 'ie6'], 'B3A88893553EF0540D56F7A7C409DFDF');
+      unflattenKeylistIntoAnswers(['zh', 'gecko'], 'B41AF26D5DC27CA6AD1D9754EDE7EC4D');
+      unflattenKeylistIntoAnswers(['default', 'safari'], 'C53293A41B701E3D24B773D662E19CB6');
+      unflattenKeylistIntoAnswers(['it', 'opera'], 'CB796561EB46DCB7DE254B51046EA09D');
+      unflattenKeylistIntoAnswers(['nl', 'gecko1_8'], 'D0464D4F8F7A14F42C151221C9B1FF6A');
+      unflattenKeylistIntoAnswers(['it', 'ie6'], 'D131524CEA090C97809707BD6E368B7A');
+      unflattenKeylistIntoAnswers(['default', 'gecko1_8'], 'DC8288A0F870C6C83A824E058A224627');
+      unflattenKeylistIntoAnswers(['bg', 'gecko1_8'], 'E1E97B425A6C7EDCBFBED8E26A499E25');
+      unflattenKeylistIntoAnswers(['default', 'gecko'], 'EF40CDAE5E8F2A2500E3BA875FB4CAC0');
+      unflattenKeylistIntoAnswers(['ru', 'gecko'], 'F1BD442000BAA47486F613CC889F19D9');
+      unflattenKeylistIntoAnswers(['zh', 'gecko1_8'], 'F2346D8B6E49898D3D23937F978AF4DA');
+      unflattenKeylistIntoAnswers(['fr', 'ie6'], 'F3DBD77693290FF80C86B21F48D4BD95');
+      unflattenKeylistIntoAnswers(['en', 'opera'], 'F59A5B4804FB00E431DAA7AA3D994283');
+      unflattenKeylistIntoAnswers(['pt', 'gecko1_8'], 'FF14489CEAB6138D078BD535BC237848');
+      strongName = answers[computePropValue('locale')][computePropValue('user.agent')];
+      var idx = strongName.indexOf(':');
+      if (idx != -1) {
+        softPermutationId = Number(strongName.substring(idx + 1));
+        strongName = strongName.substring(0, idx);
+      }
+      initialHtml = strongName + '.cache.html';
+    }
+     catch (e) {
+      return;
+    }
+  }
+  var onBodyDoneTimerId;
+  function onBodyDone(){
+    if (!bodyDone) {
+      bodyDone = true;
+      if (!__gwt_stylesLoaded['standard.css']) {
+        var l = $doc_0.createElement('link');
+        __gwt_stylesLoaded['standard.css'] = l;
+        l.setAttribute('rel', 'stylesheet');
+        l.setAttribute('href', base + 'standard.css');
+        $doc_0.getElementsByTagName('head')[0].appendChild(l);
+      }
+      if (!__gwt_stylesLoaded['GwtExt.css']) {
+        var l = $doc_0.createElement('link');
+        __gwt_stylesLoaded['GwtExt.css'] = l;
+        l.setAttribute('rel', 'stylesheet');
+        l.setAttribute('href', base + 'GwtExt.css');
+        $doc_0.getElementsByTagName('head')[0].appendChild(l);
+      }
+      maybeStartModule();
+      if ($doc_0.removeEventListener) {
+        $doc_0.removeEventListener('DOMContentLoaded', onBodyDone, false);
+      }
+      if (onBodyDoneTimerId) {
+        clearInterval(onBodyDoneTimerId);
+      }
+    }
+  }
+
+  if ($doc_0.addEventListener) {
+    $doc_0.addEventListener('DOMContentLoaded', function(){
+      maybeInjectFrame();
+      onBodyDone();
+    }
+    , false);
+  }
+  var onBodyDoneTimerId = setInterval(function(){
+    if (/loaded|complete/.test($doc_0.readyState)) {
+      maybeInjectFrame();
+      onBodyDone();
+    }
+  }
+  , 50);
+  $stats && $stats({moduleName:'org.opentaps.gwt.common.webapp.webapp', sessionId:$sessionId_0, subSystem:'startup', evtGroup:'bootstrap', millis:(new Date).getTime(), type:'end'});
+  $stats && $stats({moduleName:'org.opentaps.gwt.common.webapp.webapp', sessionId:$sessionId_0, subSystem:'startup', evtGroup:'loadExternalRefs', millis:(new Date).getTime(), type:'begin'});
+  if (!__gwt_scriptsLoaded['adapter/ext/ext-base.js']) {
+    __gwt_scriptsLoaded['adapter/ext/ext-base.js'] = true;
+    document.write('<script language="javascript" src="' + base + 'adapter/ext/ext-base.js"><\/script>');
+  }
+  if (!__gwt_scriptsLoaded['ext-all.js']) {
+    __gwt_scriptsLoaded['ext-all.js'] = true;
+    document.write('<script language="javascript" src="' + base + 'ext-all.js"><\/script>');
+  }
+  $doc_0.write('<script defer="defer">org_opentaps_gwt_common_webapp_webapp.onInjectionDone(\'org.opentaps.gwt.common.webapp.webapp\')<\/script>');
+}
+
+org_opentaps_gwt_common_webapp_webapp();

@@ -1,0 +1,34 @@
+{"version":8,"type":"context-options","origin":"library","browserName":"chromium","playwrightVersion":"1.59.0-alpha-1771104257000","options":{"channel":"chrome","ignoreAllDefaultArgs":false,"ignoreDefaultArgs":["--disable-extensions"],"assistantMode":true,"handleSIGINT":false,"handleSIGTERM":false,"timeout":180000,"headless":false,"tracesDir":"D:\\Praveen\\AI Course - Intermediate\\Week 9 - Playwright MCP\\No Code Agent\\no-code\\no-code\\artifacts\\80641a6d-d4c6-45b6-b8a9-1633c49265cd\\traces","chromiumSandbox":true,"cdpPort":57290,"noDefaultViewport":false,"viewport":{"width":1280,"height":720},"recordVideo":{"dir":"D:\\Praveen\\AI Course - Intermediate\\Week 9 - Playwright MCP\\No Code Agent\\no-code\\no-code\\artifacts\\80641a6d-d4c6-45b6-b8a9-1633c49265cd\\videos","size":{"width":1280,"height":720}},"selectorEngines":[],"userDataDir":"C:\\Users\\Sahana Praveen\\AppData\\Local\\ms-playwright\\mcp-chrome","acceptDownloads":"accept"},"platform":"win32","wallTime":1774804514293,"monotonicTime":23463.388,"sdkLanguage":"javascript","testIdAttributeName":"data-testid","contextId":"browser-context@3f6c71f415d93e99fce268b9e1001c8b","channel":"chrome"}
+{"type":"before","callId":"call@63","startTime":23466.293,"class":"Page","method":"requests","params":{},"pageId":"page@70d2012d9d8d9d9c4cebaeabcd96cb95"}
+{"type":"after","callId":"call@63","endTime":23466.612,"result":{"requests":[]}}
+{"type":"before","callId":"call@67","startTime":23564.416,"class":"Page","method":"consoleMessages","params":{},"pageId":"page@70d2012d9d8d9d9c4cebaeabcd96cb95"}
+{"type":"after","callId":"call@67","endTime":23564.877,"result":{"messages":[]}}
+{"type":"before","callId":"call@69","startTime":23567.938,"class":"Page","method":"pageErrors","params":{},"pageId":"page@70d2012d9d8d9d9c4cebaeabcd96cb95"}
+{"type":"after","callId":"call@69","endTime":23568.186,"result":{"errors":[]}}
+{"type":"screencast-frame","pageId":"page@70d2012d9d8d9d9c4cebaeabcd96cb95","sha1":"page@70d2012d9d8d9d9c4cebaeabcd96cb95-1774804514517.jpeg","width":1280,"height":720,"timestamp":23687.5,"frameSwapWallTime":1774804514505.76}
+{"type":"screencast-frame","pageId":"page@70d2012d9d8d9d9c4cebaeabcd96cb95","sha1":"page@70d2012d9d8d9d9c4cebaeabcd96cb95-1774804514575.jpeg","width":1280,"height":720,"timestamp":23744.613,"frameSwapWallTime":1774804514566.0652}
+{"type":"before","callId":"call@73","startTime":24605.771,"class":"Page","method":"consoleMessages","params":{},"pageId":"page@70d2012d9d8d9d9c4cebaeabcd96cb95"}
+{"type":"after","callId":"call@73","endTime":24606.118,"result":{"messages":[]}}
+{"type":"before","callId":"call@75","startTime":24606.981,"class":"Page","method":"pageErrors","params":{},"pageId":"page@70d2012d9d8d9d9c4cebaeabcd96cb95"}
+{"type":"after","callId":"call@75","endTime":24607.136,"result":{"errors":[]}}
+{"type":"before","callId":"call@79","startTime":25633.255,"class":"Page","method":"consoleMessages","params":{},"pageId":"page@70d2012d9d8d9d9c4cebaeabcd96cb95"}
+{"type":"after","callId":"call@79","endTime":25633.701,"result":{"messages":[]}}
+{"type":"before","callId":"call@81","startTime":25635.531,"class":"Page","method":"pageErrors","params":{},"pageId":"page@70d2012d9d8d9d9c4cebaeabcd96cb95"}
+{"type":"after","callId":"call@81","endTime":25635.805,"result":{"errors":[]}}
+{"type":"before","callId":"call@86","startTime":25667.486,"class":"Page","method":"consoleMessages","params":{},"pageId":"page@70d2012d9d8d9d9c4cebaeabcd96cb95"}
+{"type":"after","callId":"call@86","endTime":25667.873,"result":{"messages":[]}}
+{"type":"before","callId":"call@88","startTime":25668.916,"class":"Page","method":"pageErrors","params":{},"pageId":"page@70d2012d9d8d9d9c4cebaeabcd96cb95"}
+{"type":"after","callId":"call@88","endTime":25669.116,"result":{"errors":[]}}
+{"type":"before","callId":"call@90","startTime":25676.302,"class":"Page","method":"screenshot","params":{"timeout":5000,"type":"png","scale":"css"},"pageId":"page@70d2012d9d8d9d9c4cebaeabcd96cb95","beforeSnapshot":"before@call@90"}
+{"type":"frame-snapshot","snapshot":{"callId":"call@90","snapshotName":"before@call@90","pageId":"page@70d2012d9d8d9d9c4cebaeabcd96cb95","frameId":"frame@8927c708c72d8b7385326d2a07e91f1b","frameUrl":"about:blank","html":["HTML",{},["HEAD",{},["BASE",{"href":"about:blank"}]],["BODY"]],"viewport":{"width":1280,"height":720},"timestamp":25681.1,"wallTime":1774804516510,"collectionTime":1.800000011920929,"resourceOverrides":[],"isMainFrame":true}}
+{"type":"log","callId":"call@90","time":25683.622,"message":"taking page screenshot"}
+{"type":"log","callId":"call@90","time":25689.102,"message":"waiting for fonts to load..."}
+{"type":"log","callId":"call@90","time":25692.735,"message":"fonts loaded"}
+{"type":"after","callId":"call@90","endTime":25758.603,"result":{"binary":"<Buffer>"},"afterSnapshot":"after@call@90"}
+{"type":"frame-snapshot","snapshot":{"callId":"call@90","snapshotName":"after@call@90","pageId":"page@70d2012d9d8d9d9c4cebaeabcd96cb95","frameId":"frame@8927c708c72d8b7385326d2a07e91f1b","frameUrl":"about:blank","html":[[1,3]],"viewport":{"width":1280,"height":720},"timestamp":25761.688,"wallTime":1774804516591,"collectionTime":0.29999999701976776,"resourceOverrides":[],"isMainFrame":true}}
+{"type":"screencast-frame","pageId":"page@70d2012d9d8d9d9c4cebaeabcd96cb95","sha1":"page@70d2012d9d8d9d9c4cebaeabcd96cb95-1774804516596.jpeg","width":1280,"height":720,"timestamp":25765.972,"frameSwapWallTime":1774804516585.652}
+{"type":"screencast-frame","pageId":"page@70d2012d9d8d9d9c4cebaeabcd96cb95","sha1":"page@70d2012d9d8d9d9c4cebaeabcd96cb95-1774804516620.jpeg","width":1280,"height":720,"timestamp":25790.056,"frameSwapWallTime":1774804516610.3052}
+{"type":"before","callId":"call@94","startTime":25813.057,"class":"Page","method":"consoleMessages","params":{},"pageId":"page@70d2012d9d8d9d9c4cebaeabcd96cb95"}
+{"type":"after","callId":"call@94","endTime":25813.795,"result":{"messages":[]}}
+{"type":"before","callId":"call@96","startTime":25815.012,"class":"Page","method":"pageErrors","params":{},"pageId":"page@70d2012d9d8d9d9c4cebaeabcd96cb95"}
+{"type":"after","callId":"call@96","endTime":25815.194,"result":{"errors":[]}}

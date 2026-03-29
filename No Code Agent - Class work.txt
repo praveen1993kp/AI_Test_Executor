@@ -1,0 +1,77 @@
+------------------- CLASSROOM ------------------------------
+
+Classroom Activities
+
+- Setup on your local
+- Execute a simple testcase (like leaftaps)
+- Explore the feature and base code
+- Come up with questions
+
+- Try with another application
+
+    - Change URL
+    - Change the feature file
+    - Execute !
+    - Likely : Test will fail in between !
+
+Homework activities
+
+- Understand the failure (locator related issues)
+- Come up with locator strategy (LLM with rules based as fall back)
+
+- Add new features
+
+    - Trace viewer 
+    - Reporting with history (for re-run)
+    - Dashboard where you can see all executions
+    - Fix settings tab !
+
+- Come with your learning, features and questions 
+
+
+
+---------------- Steps --------------------------
+
+1. Extract the ZIP file. 
+2. Import the project into VS Code. 
+3. Update the .env file in the root folder with your Groq ID and LLM_API_KEY. 
+
+4. Open the terminal and run the following commands: 
+a. npm install 
+b. npm run dev 
+
+5. Open another terminal and perform the following: 
+a. Navigate to web-app using: cd web-app 
+b. npm install 
+c. npm run dev 
+
+6. Open the browser and perform the following: 
+
+a. Navigate to http://localhost:5173 
+b. Go to Settings and update: 
+1. Viewport 
+2. Execution → Base URL as http://leaftaps.com/opentaps 
+c. Go to Editor and paste the feature steps provided below
+
+---------------- Gherkin File -------------------------
+
+Feature: Create Lead in Leaftaps Application
+  As a user
+  I want to create a new lead
+  So that I can manage lead information
+  @smoke @createlead
+  Scenario: Verify user can create a new lead successfully
+    Given I navigate to Leaftaps application
+    When I enter username as "Democsr2"
+    And I enter password as "crmsfa"
+    And I click the login button
+    When I click on the "CRM/SFA" link
+    And I click on the "Leads" tab
+    And I click on the "Create Lead" link
+    When I enter the Company Name as "TestLeaf" inside main container
+    And I enter the First name as "Sankar"
+    And I enter the Last name as "Govindharaj"
+    And I select the Source as "Employee"
+    And I select the Marketing Campaign as "Automobile"
+    And I click the Create Lead button
+    Then I should verify the Status is displayed as "Assigned"
