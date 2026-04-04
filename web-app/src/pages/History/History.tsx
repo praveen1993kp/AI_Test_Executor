@@ -70,10 +70,20 @@ export function History() {
 
   // Build request params from state
   const buildRequestParams = useCallback((): ListExecutionsRequest => {
+    let apiSortBy: 'createdAt' | 'startedAt' | 'completedAt' | 'name' = 'createdAt';
+    
+    if (sortField === 'duration') {
+      apiSortBy = 'completedAt';
+    } else if (sortField === 'status') {
+      apiSortBy = 'createdAt';
+    } else if (sortField === 'name') {
+      apiSortBy = 'name';
+    }
+    
     const params: ListExecutionsRequest = {
       page: currentPage,
       limit: pageSize,
-      sortBy: sortField === 'duration' ? 'completedAt' : sortField,
+      sortBy: apiSortBy,
       sortOrder,
     };
 

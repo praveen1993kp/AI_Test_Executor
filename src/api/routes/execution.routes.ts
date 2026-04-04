@@ -17,6 +17,7 @@ import {
   downloadArtifactHandler,
   deleteExecutionHandler,
   getRunningExecutionsHandler,
+  viewTraceHandler,
 } from '../controllers/execution.controller';
 import {
   createExecutionValidator,
@@ -116,5 +117,12 @@ router.get('/:id/artifacts/:artifactId', downloadArtifactValidator, downloadArti
  * @access  Public
  */
 router.delete('/:id', deleteExecutionValidator, deleteExecutionHandler);
+
+/**
+ * @route   GET /api/execution/:id/traces/:traceId/viewer
+ * @desc    View trace file in Playwright trace viewer
+ * @access  Public
+ */
+router.get('/:id/traces/:traceId/viewer', viewTraceHandler);
 
 export const executionRoutes = router;

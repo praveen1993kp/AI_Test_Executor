@@ -1,0 +1,165 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - link "Skip to main content" [ref=e3] [cursor=pointer]:
+      - /url: "#fw-main-content"
+    - navigation [ref=e5]:
+      - link "Freshworks Logo HighLevel Support Portal" [ref=e6] [cursor=pointer]:
+        - /url: https://help.gohighlevel.com
+        - img "Freshworks Logo" [ref=e7]
+        - generic "HighLevel Support Portal" [ref=e8]
+      - generic [ref=e9]:
+        - list [ref=e10]:
+          - listitem [ref=e11]:
+            - link "Home" [ref=e12] [cursor=pointer]:
+              - /url: /support/home
+              - text:  Home
+          - listitem [ref=e13]:
+            - link "Knowledge base" [ref=e14] [cursor=pointer]:
+              - /url: /support/solutions
+              - text:  Knowledge base
+        - list [ref=e15]:
+          - listitem [ref=e16]:
+            - link "Login" [ref=e17] [cursor=pointer]:
+              - /url: /support/login
+          - listitem [ref=e18]:
+            - link "Sign up" [ref=e19] [cursor=pointer]:
+              - /url: /support/signup
+          - listitem
+  - main [ref=e20]:
+    - generic [ref=e24]:
+      - heading "Hi, how can we help you?" [level=1] [ref=e25]
+      - generic [ref=e27]:
+        - generic [ref=e28]:
+          - textbox "Enter the search term here...." [ref=e29]
+          - button "Search" [ref=e30] [cursor=pointer]:
+            - generic [ref=e31]: 
+        - text:     
+    - generic [ref=e35]:
+      - link "Getting Started w/ HighLevel" [ref=e37] [cursor=pointer]:
+        - /url: /support/solutions/155000000204
+        - img "Getting Started w/ HighLevel" [ref=e39]
+        - paragraph [ref=e41]: Getting Started w/ HighLevel
+      - link "Customer Support" [ref=e43] [cursor=pointer]:
+        - /url: /support/solutions/155000000145
+        - img "Customer Support" [ref=e45]
+        - paragraph [ref=e47]: Customer Support
+      - link "Agency View" [ref=e49] [cursor=pointer]:
+        - /url: /support/solutions/155000000148
+        - img "Agency View" [ref=e51]
+        - paragraph [ref=e53]: Agency View
+      - link "AI Employee" [ref=e55] [cursor=pointer]:
+        - /url: /support/solutions/155000000184
+        - img "AI Employee" [ref=e57]
+        - paragraph [ref=e59]: AI Employee
+      - link "SaaS Configurator" [ref=e61] [cursor=pointer]:
+        - /url: /support/solutions/48000453216
+        - img "SaaS Configurator" [ref=e63]
+        - paragraph [ref=e65]: SaaS Configurator
+      - link "Phone System" [ref=e67] [cursor=pointer]:
+        - /url: /support/solutions/48000415161
+        - img "Phone System" [ref=e69]
+        - paragraph [ref=e71]: Phone System
+      - link "Email" [ref=e73] [cursor=pointer]:
+        - /url: /support/solutions/48000449563
+        - img "Email" [ref=e75]
+        - paragraph [ref=e77]: Email
+      - link "Contacts" [ref=e79] [cursor=pointer]:
+        - /url: /support/solutions/155000000123
+        - img "Contacts" [ref=e81]
+        - paragraph [ref=e83]: Contacts
+    - generic [ref=e86]:
+      - generic [ref=e87]:
+        - heading "Most popular articles" [level=4] [ref=e89]
+        - link "View all articles" [ref=e91] [cursor=pointer]:
+          - /url: /support/solutions
+      - generic [ref=e93]:
+        - link "Advanced filters for Search" [ref=e94] [cursor=pointer]:
+          - /url: /support/solutions/articles/48001060529-highlevel-api-documentation
+          - generic [ref=e96]: 
+          - generic [ref=e97]:
+            - paragraph [ref=e98]: HighLevel API Documentation
+            - paragraph [ref=e99]: Modified on Wed, 4 Feb at 7:34 AM
+          - paragraph
+        - link "Advanced filters for Search" [ref=e100] [cursor=pointer]:
+          - /url: /support/solutions/articles/48000982207-how-to-set-up-a-whitelabel-domain-for-the-desktop-web-app
+          - generic [ref=e102]: 
+          - generic [ref=e103]:
+            - paragraph [ref=e104]: How to Set Up a Whitelabel Domain for the Desktop Web App
+            - paragraph [ref=e105]: Modified on Fri, 26 Sep, 2025 at 1:44 PM
+          - paragraph
+        - link "Advanced filters for Search" [ref=e106] [cursor=pointer]:
+          - /url: /support/solutions/articles/48001226115-dedicated-email-sending-domains-overview-setup
+          - generic [ref=e108]: 
+          - generic [ref=e109]:
+            - paragraph [ref=e110]: Dedicated Email Sending Domains Overview & Setup
+            - paragraph [ref=e111]: Modified on Tue, 31 Mar at 7:59 AM
+          - paragraph
+        - link "Advanced filters for Search" [ref=e112] [cursor=pointer]:
+          - /url: /support/solutions/articles/155000000969-24-7-customer-support-options
+          - generic [ref=e114]: 
+          - generic [ref=e115]:
+            - paragraph [ref=e116]: 24/7 Customer Support Options
+            - paragraph [ref=e117]: Modified on Mon, 2 Jun, 2025 at 9:40 AM
+          - paragraph
+        - link "Advanced filters for Search" [ref=e118] [cursor=pointer]:
+          - /url: /support/solutions/articles/48001184920-saas-mode-full-setup-guide-faq
+          - generic [ref=e120]: 
+          - generic [ref=e121]:
+            - paragraph [ref=e122]: SaaS Mode - Full Setup Guide + FAQ
+            - paragraph [ref=e123]: Modified on Mon, 30 Mar at 7:07 AM
+          - paragraph
+        - link "Advanced filters for Search" [ref=e124] [cursor=pointer]:
+          - /url: /support/solutions/articles/48001223556-lc-phone-pricing-billing-guide
+          - generic [ref=e126]: 
+          - generic [ref=e127]:
+            - paragraph [ref=e128]: LC Phone Pricing & Billing Guide
+            - paragraph [ref=e129]: Modified on Thu, 2 Apr at 7:09 AM
+          - paragraph
+        - link "Advanced filters for Search" [ref=e130] [cursor=pointer]:
+          - /url: /support/solutions/articles/48001078171-list-of-merge-fields
+          - generic [ref=e132]: 
+          - generic [ref=e133]:
+            - paragraph [ref=e134]: List of Merge Fields
+            - paragraph [ref=e135]: Modified on Tue, 10 Mar at 8:56 AM
+          - paragraph
+        - link "Advanced filters for Search" [ref=e136] [cursor=pointer]:
+          - /url: /support/solutions/articles/48001223546-what-is-lc-lead-connector-phone-system-
+          - generic [ref=e138]: 
+          - generic [ref=e139]:
+            - paragraph [ref=e140]: What is LC (Lead Connector) Phone System?
+            - paragraph [ref=e141]: Modified on Sun, 3 Aug, 2025 at 6:12 AM
+          - paragraph
+        - link "Advanced filters for Search" [ref=e142] [cursor=pointer]:
+          - /url: /support/solutions/articles/48001153720-how-to-set-up-root-domain-subdomain-for-your-funnels-websites-
+          - generic [ref=e144]: 
+          - generic [ref=e145]:
+            - paragraph [ref=e146]: How to set up Root Domain/Subdomain for your Funnels/Websites?
+            - paragraph [ref=e147]: Modified on Thu, 18 Dec, 2025 at 6:36 AM
+          - paragraph
+        - link "Advanced filters for Search" [ref=e148] [cursor=pointer]:
+          - /url: /support/solutions/articles/155000001156-highlevel-pricing-guide
+          - generic [ref=e150]: 
+          - generic [ref=e151]:
+            - paragraph [ref=e152]: HighLevel Pricing Guide
+            - paragraph [ref=e153]: Modified on Mon, 30 Mar at 7:03 AM
+          - paragraph
+        - link "Advanced filters for Search" [ref=e154] [cursor=pointer]:
+          - /url: /support/solutions/articles/48001204848-how-do-i-find-my-client-s-location-id-
+          - generic [ref=e156]: 
+          - generic [ref=e157]:
+            - paragraph [ref=e158]: How do I find my Client's Location ID?
+            - paragraph [ref=e159]: Modified on Fri, 20 Mar at 9:48 AM
+          - paragraph
+        - link "Advanced filters for Search" [ref=e160] [cursor=pointer]:
+          - /url: /support/solutions/articles/48001213941-lc-phone-messaging-policy
+          - generic [ref=e162]: 
+          - generic [ref=e163]:
+            - paragraph [ref=e164]: LC - Phone Messaging Policy
+            - paragraph [ref=e165]: Modified on Fri, 13 Feb at 8:07 AM
+          - paragraph
+  - contentinfo [ref=e166]:
+    - navigation [ref=e167]:
+      - link "Home" [ref=e168] [cursor=pointer]:
+        - /url: /support/home
+      - link "Knowledge base" [ref=e169] [cursor=pointer]:
+        - /url: /support/solutions

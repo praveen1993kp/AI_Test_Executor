@@ -221,8 +221,13 @@ export async function createExecutionHandler(
     const maxRetries = body.maxRetries ?? options.maxRetries;
     const timeout = browserConfig?.defaultTimeout ?? options.timeout;
     const screenshotOnFailure = browserConfig?.screenshotOnFailure ?? options.screenshotOnFailure;
-    const recordVideo = browserConfig?.recordVideo ?? options.recordVideo;
-    const traceEnabled = browserConfig?.traceEnabled ?? options.traceEnabled;
+    const disableArtifacts = process.env.MCP_DISABLE_VIDEO_TRACE === 'true';
+    const recordVideo = disableArtifacts
+      ? false
+      : browserConfig?.recordVideo ?? options.recordVideo;
+    const traceEnabled = disableArtifacts
+      ? false
+      : browserConfig?.traceEnabled ?? options.traceEnabled;
     
     // Build test run config
     const config: TestRunConfig = {
@@ -916,6 +921,98 @@ export async function getRunningExecutionsHandler(
       count: runningPlans.length,
       executions: runningPlans.map(toExecutionResponse),
     });
+  } catch (error) {
+    next(error);
+  }
+}
+
+/**
+ * GET /execution/:id/traces/:traceId/viewer
+ * Serve Playwright trace viewer for a specific trace file
+ */
+export async function viewTraceHandler(
+  req: Request,
+  res: Response,
+  next: NextFunction
+): Promise<void> {
+  try {
+    const { id, traceId } = req.params;
+    const fs = await import('fs').then(m => m.promises);
+    const path = await import('path');
+    
+    // Construct path to trace file
+    const tracePath = path.resolve(
+      process.cwd(),
+      'artifacts',
+      id,
+      'traces',
+      traceId
+    );
+    
+    // Check if trace file exists
+    try {
+      await fs.access(tracePath);
+    } catch {
+      res.status(404).json({
+        error: 'Trace file not found',
+        traceId,
+        executionId: id,
+      });
+      return;
+    }
+    
+    // Read the trace file
+    const traceBuffer = await fs.readFile(tracePath);
+    const traceBase64 = traceBuffer.toString('base64');
+    
+    // Serve Playwright trace viewer with the trace embedded
+    const html = `<!DOCTYPE html>
+<html>
+<head>
+    <title>Playwright Trace Viewer - ${traceId}</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            overflow: hidden;
+        }
+        #viewer {
+            width: 100vw;
+            height: 100vh;
+        }
+    </style>
+</head>
+<body>
+    <div id="viewer"></div>
+    <script type="module">
+        import { TraceViewer } from 'https://cdn.jsdelivr.net/npm/@playwright/test@latest/bundles/trace-viewer.js';
+        
+        // Decode and create blob from base64 trace
+        const binaryString = atob('${traceBase64}');
+        const bytes = new Uint8Array(binaryString.length);
+        for (let i = 0; i < binaryString.length; i++) {
+            bytes[i] = binaryString.charCodeAt(i);
+        }
+        const traceBlob = new Blob([bytes], { type: 'application/zip' });
+        const traceFile = new File([traceBlob], '${traceId}', { type: 'application/zip' });
+        
+        // Initialize and load trace
+        const viewer = new TraceViewer();
+        const viewerElement = document.getElementById('viewer');
+        viewerElement.appendChild(viewer.render());
+        viewer.openTrace([traceFile]);
+    </script>
+</body>
+</html>`;
+    
+    res.setHeader('Content-Type', 'text/html; charset=utf-8');
+    res.send(html);
   } catch (error) {
     next(error);
   }

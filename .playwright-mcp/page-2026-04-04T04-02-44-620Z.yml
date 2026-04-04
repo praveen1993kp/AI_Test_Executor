@@ -1,0 +1,334 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - link "Skip to main content" [ref=e3] [cursor=pointer]:
+      - /url: "#fw-main-content"
+    - navigation [ref=e5]:
+      - link "Freshworks Logo HighLevel Support Portal" [ref=e6] [cursor=pointer]:
+        - /url: https://help.gohighlevel.com
+        - img "Freshworks Logo" [ref=e7]
+        - generic "HighLevel Support Portal" [ref=e8]
+      - generic [ref=e9]:
+        - list [ref=e10]:
+          - listitem [ref=e11]:
+            - link "Home" [ref=e12] [cursor=pointer]:
+              - /url: /support/home
+              - text:  Home
+          - listitem [ref=e13]:
+            - link "Knowledge base" [ref=e14] [cursor=pointer]:
+              - /url: /support/solutions
+              - text:  Knowledge base
+        - list [ref=e15]:
+          - listitem [ref=e16]:
+            - link "Login" [ref=e17] [cursor=pointer]:
+              - /url: /support/login
+          - listitem [ref=e18]:
+            - link "Sign up" [ref=e19] [cursor=pointer]:
+              - /url: /support/signup
+          - listitem
+  - main [ref=e20]:
+    - generic [ref=e23]:
+      - navigation "breadcrumb" [ref=e25]:
+        - list [ref=e26]:
+          - listitem [ref=e27]:
+            - link "Home" [ref=e28] [cursor=pointer]:
+              - /url: /support/home
+          - listitem [ref=e29]:
+            - text: 
+            - link "Knowledge base" [ref=e30] [cursor=pointer]:
+              - /url: /support/solutions
+          - text: 
+      - generic [ref=e33]:
+        - generic [ref=e34]:
+          - textbox "Find some solutions here..." [ref=e35]
+          - button "Search" [ref=e36] [cursor=pointer]:
+            - generic [ref=e37]: 
+        - text:     
+    - generic [ref=e41]:
+      - img "category image" [ref=e43]
+      - generic [ref=e44]:
+        - heading "AI Employee" [level=1] [ref=e45]
+        - paragraph
+    - generic [ref=e49]:
+      - generic [ref=e50]:
+        - heading " AI Employee (6)" [ref=e52] [cursor=pointer]:
+          - generic [ref=e54]: 
+          - generic [ref=e55]: AI Employee (6)
+        - list [ref=e56]:
+          - listitem [ref=e57]:
+            - link " AI Tools in HighLevel" [ref=e58] [cursor=pointer]:
+              - /url: /support/solutions/articles/155000002166-ai-tools-in-highlevel
+              - generic [ref=e60]: 
+              - generic [ref=e61]: AI Tools in HighLevel
+          - listitem [ref=e62]:
+            - link " AI Employee Overview" [ref=e63] [cursor=pointer]:
+              - /url: /support/solutions/articles/155000003906-ai-employee-overview
+              - generic [ref=e65]: 
+              - generic [ref=e66]: AI Employee Overview
+          - listitem [ref=e67]:
+            - link " AI Product Pricing Update" [ref=e68] [cursor=pointer]:
+              - /url: /support/solutions/articles/155000006652-ai-product-pricing-update
+              - generic [ref=e70]: 
+              - generic [ref=e71]: AI Product Pricing Update
+          - listitem [ref=e72]:
+            - link " Season of AI Promotion Ending Information & FAQ's" [ref=e73] [cursor=pointer]:
+              - /url: /support/solutions/articles/155000004420-season-of-ai-promotion-ending-information-faq-s
+              - generic [ref=e75]: 
+              - generic [ref=e76]: Season of AI Promotion Ending Information & FAQ's
+          - listitem [ref=e77]:
+            - link " Introducing AI Build Hours" [ref=e78] [cursor=pointer]:
+              - /url: /support/solutions/articles/155000006137-introducing-ai-build-hours
+              - generic [ref=e80]: 
+              - generic [ref=e81]: Introducing AI Build Hours
+        - link "View all 6" [ref=e82] [cursor=pointer]:
+          - /url: /support/solutions/folders/155000000941
+      - generic [ref=e83]:
+        - heading " Voice AI (34)" [ref=e85] [cursor=pointer]:
+          - generic [ref=e87]: 
+          - generic [ref=e88]: Voice AI (34)
+        - list [ref=e89]:
+          - listitem [ref=e90]:
+            - link " AI Voice Agents Overview" [ref=e91] [cursor=pointer]:
+              - /url: /support/solutions/articles/155000003911-ai-voice-agents-overview
+              - generic [ref=e93]: 
+              - generic [ref=e94]: AI Voice Agents Overview
+          - listitem [ref=e95]:
+            - link " How to Create Voice AI Agents" [ref=e96] [cursor=pointer]:
+              - /url: /support/solutions/articles/155000004107-how-to-create-voice-ai-agents
+              - generic [ref=e98]: 
+              - generic [ref=e99]: How to Create Voice AI Agents
+          - listitem [ref=e100]:
+            - link " Testing Voice AI Agents" [ref=e101] [cursor=pointer]:
+              - /url: /support/solutions/articles/155000004108-testing-voice-ai-agents
+              - generic [ref=e103]: 
+              - generic [ref=e104]: Testing Voice AI Agents
+          - listitem [ref=e105]:
+            - link " Inbound Call Flow for Voice AI calls" [ref=e106] [cursor=pointer]:
+              - /url: /support/solutions/articles/155000003431-inbound-call-flow-for-voice-ai-calls
+              - generic [ref=e108]: 
+              - generic [ref=e109]: Inbound Call Flow for Voice AI calls
+          - listitem [ref=e110]:
+            - link " Working hours for AI Employee" [ref=e111] [cursor=pointer]:
+              - /url: /support/solutions/articles/155000004139-working-hours-for-ai-employee
+              - generic [ref=e113]: 
+              - generic [ref=e114]: Working hours for AI Employee
+        - link "View all 34" [ref=e115] [cursor=pointer]:
+          - /url: /support/solutions/folders/155000000930
+      - generic [ref=e116]:
+        - heading " Workflow AI (3)" [ref=e118] [cursor=pointer]:
+          - generic [ref=e120]: 
+          - generic [ref=e121]: Workflow AI (3)
+        - list [ref=e122]:
+          - listitem [ref=e123]:
+            - link " Workflow AI Assistant" [ref=e124] [cursor=pointer]:
+              - /url: /support/solutions/articles/155000003970-workflow-ai-assistant
+              - generic [ref=e126]: 
+              - generic [ref=e127]: Workflow AI Assistant
+          - listitem [ref=e128]:
+            - link " AI-Powered Custom Code Generation in Workflows" [ref=e129] [cursor=pointer]:
+              - /url: /support/solutions/articles/155000004692-ai-powered-custom-code-generation-in-workflows
+              - generic [ref=e131]: 
+              - generic [ref=e132]: AI-Powered Custom Code Generation in Workflows
+          - listitem [ref=e133]:
+            - link " Voice Dictation in AI Builder & Assistant" [ref=e134] [cursor=pointer]:
+              - /url: /support/solutions/articles/155000007418-voice-dictation-in-ai-builder-assistant
+              - generic [ref=e136]: 
+              - generic [ref=e137]: Voice Dictation in AI Builder & Assistant
+      - generic [ref=e138]:
+        - heading " Conversation AI (22)" [ref=e140] [cursor=pointer]:
+          - generic [ref=e142]: 
+          - generic [ref=e143]: Conversation AI (22)
+        - list [ref=e144]:
+          - listitem [ref=e145]:
+            - link " Getting Started w/ Conversation AI" [ref=e146] [cursor=pointer]:
+              - /url: /support/solutions/folders/155000000931
+              - generic [ref=e148]: 
+              - generic [ref=e149]: Getting Started w/ Conversation AI
+          - listitem [ref=e150]:
+            - link " Conversation AI - Response Modes" [ref=e151] [cursor=pointer]:
+              - /url: /support/solutions/folders/155000000933
+              - generic [ref=e153]: 
+              - generic [ref=e154]: Conversation AI - Response Modes
+          - listitem [ref=e155]:
+            - link " Conversation AI - Training Bots" [ref=e156] [cursor=pointer]:
+              - /url: /support/solutions/folders/155000000932
+              - generic [ref=e158]: 
+              - generic [ref=e159]: Conversation AI - Training Bots
+          - listitem [ref=e160]:
+            - link " Conversation AI - Goals, Prompts, & Actions" [ref=e161] [cursor=pointer]:
+              - /url: /support/solutions/folders/155000000934
+              - generic [ref=e163]: 
+              - generic [ref=e164]: Conversation AI - Goals, Prompts, & Actions
+          - listitem [ref=e165]:
+            - link " Conversation AI + Workflows" [ref=e166] [cursor=pointer]:
+              - /url: /support/solutions/folders/155000001043
+              - generic [ref=e168]: 
+              - generic [ref=e169]: Conversation AI + Workflows
+        - link "View all 22" [ref=e170] [cursor=pointer]:
+          - /url: /support/solutions/folders/155000000929
+      - generic [ref=e171]:
+        - heading " Content AI (7)" [ref=e173] [cursor=pointer]:
+          - generic [ref=e175]: 
+          - generic [ref=e176]: Content AI (7)
+        - list [ref=e177]:
+          - listitem [ref=e178]:
+            - link " Content AI in Social Planner" [ref=e179] [cursor=pointer]:
+              - /url: /support/solutions/folders/48000690217
+              - generic [ref=e181]: 
+              - generic [ref=e182]: Content AI in Social Planner
+          - listitem [ref=e183]:
+            - link " Content AI in the Email Builder" [ref=e184] [cursor=pointer]:
+              - /url: /support/solutions/folders/48000690786
+              - generic [ref=e186]: 
+              - generic [ref=e187]: Content AI in the Email Builder
+          - listitem [ref=e188]:
+            - link " Content AI in Funnels and Website" [ref=e189] [cursor=pointer]:
+              - /url: /support/solutions/folders/155000000231
+              - generic [ref=e191]: 
+              - generic [ref=e192]: Content AI in Funnels and Website
+          - listitem [ref=e193]:
+            - link " Content AI in Blogs" [ref=e194] [cursor=pointer]:
+              - /url: /support/solutions/folders/155000000232
+              - generic [ref=e196]: 
+              - generic [ref=e197]: Content AI in Blogs
+          - listitem [ref=e198]:
+            - link " How to Find Past Records of Content Generated by Content AI" [ref=e199] [cursor=pointer]:
+              - /url: /support/solutions/articles/48001234812-how-to-find-past-records-of-content-generated-by-content-ai
+              - generic [ref=e201]: 
+              - generic [ref=e202]: How to Find Past Records of Content Generated by Content AI
+        - link "View all 7" [ref=e203] [cursor=pointer]:
+          - /url: /support/solutions/folders/155000000937
+      - generic [ref=e204]:
+        - heading " Ask AI (8)" [ref=e206] [cursor=pointer]:
+          - generic [ref=e208]: 
+          - generic [ref=e209]: Ask AI (8)
+        - list [ref=e210]:
+          - listitem [ref=e211]:
+            - link " Introduction to Ask AI Assistant" [ref=e212] [cursor=pointer]:
+              - /url: /support/solutions/articles/155000005327-introduction-to-ask-ai-assistant
+              - generic [ref=e214]: 
+              - generic [ref=e215]: Introduction to Ask AI Assistant
+          - listitem [ref=e216]:
+            - link " Contact Summary Agent in Ask AI" [ref=e217] [cursor=pointer]:
+              - /url: /support/solutions/articles/155000005484-contact-summary-agent-in-ask-ai
+              - generic [ref=e219]: 
+              - generic [ref=e220]: Contact Summary Agent in Ask AI
+          - listitem [ref=e221]:
+            - link " Funnel Creation Agent in Ask AI" [ref=e222] [cursor=pointer]:
+              - /url: /support/solutions/articles/155000005521-funnel-creation-agent-in-ask-ai
+              - generic [ref=e224]: 
+              - generic [ref=e225]: Funnel Creation Agent in Ask AI
+          - listitem [ref=e226]:
+            - link " How to Generate and Edit Images Using Ask AI" [ref=e227] [cursor=pointer]:
+              - /url: /support/solutions/articles/155000005764-how-to-generate-and-edit-images-using-ask-ai
+              - generic [ref=e229]: 
+              - generic [ref=e230]: How to Generate and Edit Images Using Ask AI
+          - listitem [ref=e231]:
+            - link " Conversational Editing of Content with Ask AI" [ref=e232] [cursor=pointer]:
+              - /url: /support/solutions/articles/155000005765-conversational-editing-of-content-with-ask-ai
+              - generic [ref=e234]: 
+              - generic [ref=e235]: Conversational Editing of Content with Ask AI
+        - link "View all 8" [ref=e236] [cursor=pointer]:
+          - /url: /support/solutions/folders/155000001210
+      - generic [ref=e237]:
+        - heading " AI Studio (2)" [ref=e239] [cursor=pointer]:
+          - generic [ref=e241]: 
+          - generic [ref=e242]: AI Studio (2)
+        - list [ref=e243]:
+          - listitem [ref=e244]:
+            - link " AI Studio in HighLevel" [ref=e245] [cursor=pointer]:
+              - /url: /support/solutions/articles/155000007587-ai-studio-in-highlevel
+              - generic [ref=e247]: 
+              - generic [ref=e248]: AI Studio in HighLevel
+          - listitem [ref=e249]:
+            - link " Connect Forms and Calendars in AI Studio" [ref=e250] [cursor=pointer]:
+              - /url: /support/solutions/articles/155000007599-connect-forms-and-calendars-in-ai-studio
+              - generic [ref=e252]: 
+              - generic [ref=e253]: Connect Forms and Calendars in AI Studio
+      - generic [ref=e254]:
+        - heading " Agent Studio (10)" [ref=e256] [cursor=pointer]:
+          - generic [ref=e258]: 
+          - generic [ref=e259]: Agent Studio (10)
+        - list [ref=e260]:
+          - listitem [ref=e261]:
+            - link " How to Use the AI Agent Studio in HighLevel" [ref=e262] [cursor=pointer]:
+              - /url: /support/solutions/articles/155000006058-how-to-use-the-ai-agent-studio-in-highlevel
+              - generic [ref=e264]: 
+              - generic [ref=e265]: How to Use the AI Agent Studio in HighLevel
+          - listitem [ref=e266]:
+            - link " How to Set Up Agent Studio Triggers for Real-Time Starts" [ref=e267] [cursor=pointer]:
+              - /url: /support/solutions/articles/155000007310-how-to-set-up-agent-studio-triggers-for-real-time-starts
+              - generic [ref=e269]: 
+              - generic [ref=e270]: How to Set Up Agent Studio Triggers for Real-Time Starts
+          - listitem [ref=e271]:
+            - 'link " Agent Studio Template Library: Build AI Agents Faster with Reusable Templates" [ref=e272] [cursor=pointer]':
+              - /url: /support/solutions/articles/155000007318-agent-studio-template-library-build-ai-agents-faster-with-reusable-templates
+              - generic [ref=e274]: 
+              - generic [ref=e275]: "Agent Studio Template Library: Build AI Agents Faster with Reusable Templates"
+          - listitem [ref=e276]:
+            - link " Agent Studio Overview" [ref=e277] [cursor=pointer]:
+              - /url: /support/solutions/articles/155000007393-agent-studio-overview
+              - generic [ref=e279]: 
+              - generic [ref=e280]: Agent Studio Overview
+          - listitem [ref=e281]:
+            - link " Agent Studio - Router Tool (AI & Conditional Router)" [ref=e282] [cursor=pointer]:
+              - /url: /support/solutions/articles/155000007404-agent-studio-router-tool-ai-conditional-router-
+              - generic [ref=e284]: 
+              - generic [ref=e285]: Agent Studio - Router Tool (AI & Conditional Router)
+        - link "View all 10" [ref=e286] [cursor=pointer]:
+          - /url: /support/solutions/folders/155000001368
+      - generic [ref=e287]:
+        - heading " Email AI (1)" [ref=e289] [cursor=pointer]:
+          - generic [ref=e291]: 
+          - generic [ref=e292]: Email AI (1)
+        - list [ref=e293]:
+          - listitem [ref=e294]:
+            - link " Email Campaign Agent (Beta)" [ref=e295] [cursor=pointer]:
+              - /url: /support/solutions/articles/155000006670-email-campaign-agent-beta-
+              - generic [ref=e297]: 
+              - generic [ref=e298]: Email Campaign Agent (Beta)
+      - generic [ref=e299]:
+        - heading " MCP Server (1)" [ref=e301] [cursor=pointer]:
+          - generic [ref=e303]: 
+          - generic [ref=e304]: MCP Server (1)
+        - list [ref=e305]:
+          - listitem [ref=e306]:
+            - link " How to Use the HighLevel MCP Server" [ref=e307] [cursor=pointer]:
+              - /url: /support/solutions/articles/155000005741-how-to-use-the-highlevel-mcp-server
+              - generic [ref=e309]: 
+              - generic [ref=e310]: How to Use the HighLevel MCP Server
+      - generic [ref=e311]:
+        - heading " Knowledge Bases (5)" [ref=e313] [cursor=pointer]:
+          - generic [ref=e315]: 
+          - generic [ref=e316]: Knowledge Bases (5)
+        - list [ref=e317]:
+          - listitem [ref=e318]:
+            - link " Knowledge Base - Web Crawler" [ref=e319] [cursor=pointer]:
+              - /url: /support/solutions/articles/155000006625-knowledge-base-web-crawler
+              - generic [ref=e321]: 
+              - generic [ref=e322]: Knowledge Base - Web Crawler
+          - listitem [ref=e323]:
+            - link " AI Employee - Knowledge Base Tables" [ref=e324] [cursor=pointer]:
+              - /url: /support/solutions/articles/155000006637-ai-employee-knowledge-base-tables
+              - generic [ref=e326]: 
+              - generic [ref=e327]: AI Employee - Knowledge Base Tables
+          - listitem [ref=e328]:
+            - link " Auto Refresh of Knowledge Base Trained Links" [ref=e329] [cursor=pointer]:
+              - /url: /support/solutions/articles/155000006539-auto-refresh-of-knowledge-base-trained-links
+              - generic [ref=e331]: 
+              - generic [ref=e332]: Auto Refresh of Knowledge Base Trained Links
+          - listitem [ref=e333]:
+            - link " Knowledge Base - Document & Rich-Text Support" [ref=e334] [cursor=pointer]:
+              - /url: /support/solutions/articles/155000006671-knowledge-base-document-rich-text-support
+              - generic [ref=e336]: 
+              - generic [ref=e337]: Knowledge Base - Document & Rich-Text Support
+          - listitem [ref=e338]:
+            - link " Knowledge Base Overview" [ref=e339] [cursor=pointer]:
+              - /url: /support/solutions/articles/155000007313-knowledge-base-overview
+              - generic [ref=e341]: 
+              - generic [ref=e342]: Knowledge Base Overview
+  - contentinfo [ref=e343]:
+    - navigation [ref=e344]:
+      - link "Home" [ref=e345] [cursor=pointer]:
+        - /url: /support/home
+      - link "Knowledge base" [ref=e346] [cursor=pointer]:
+        - /url: /support/solutions

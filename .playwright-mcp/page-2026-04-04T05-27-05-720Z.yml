@@ -1,0 +1,481 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - link "Skip to main content" [ref=e3] [cursor=pointer]:
+      - /url: "#fw-main-content"
+    - navigation [ref=e5]:
+      - link "Freshworks Logo HighLevel Support Portal" [ref=e6] [cursor=pointer]:
+        - /url: https://help.gohighlevel.com
+        - img "Freshworks Logo" [ref=e7]
+        - generic "HighLevel Support Portal" [ref=e8]
+      - generic [ref=e9]:
+        - list [ref=e10]:
+          - listitem [ref=e11]:
+            - link "Home" [ref=e12] [cursor=pointer]:
+              - /url: /support/home
+              - text:  Home
+          - listitem [ref=e13]:
+            - link "Knowledge base" [ref=e14] [cursor=pointer]:
+              - /url: /support/solutions
+              - text:  Knowledge base
+        - list [ref=e15]:
+          - listitem [ref=e16]:
+            - link "Login" [ref=e17] [cursor=pointer]:
+              - /url: /support/login
+          - listitem [ref=e18]:
+            - link "Sign up" [ref=e19] [cursor=pointer]:
+              - /url: /support/signup
+          - listitem
+  - main [ref=e20]:
+    - generic [ref=e23]:
+      - navigation "breadcrumb" [ref=e25]:
+        - list [ref=e26]:
+          - listitem [ref=e27]:
+            - link "Home" [ref=e28] [cursor=pointer]:
+              - /url: /support/home
+          - listitem [ref=e29]:
+            - text: 
+            - link "Knowledge base" [ref=e30] [cursor=pointer]:
+              - /url: /support/solutions
+          - listitem [ref=e31]:
+            - text: 
+            - link "AI Employee" [ref=e32] [cursor=pointer]:
+              - /url: /support/solutions/155000000184
+          - listitem [ref=e33]:
+            - text: 
+            - link "Agent Studio" [ref=e34] [cursor=pointer]:
+              - /url: /support/solutions/folders/155000001368
+          - text:  
+      - generic [ref=e37]:
+        - generic [ref=e38]:
+          - textbox "Find some solutions here..." [ref=e39]
+          - button "Search" [ref=e40] [cursor=pointer]:
+            - generic [ref=e41]: 
+        - text:     
+    - generic [ref=e45]:
+      - generic [ref=e47]: 
+      - generic [ref=e48]:
+        - heading "How to Use the AI Agent Studio in HighLevel" [level=1] [ref=e49]
+        - paragraph [ref=e50]: "Modified on: Wed, 25 Mar, 2026 at 2:27 PM"
+    - generic [ref=e53]:
+      - generic [ref=e54]:
+        - generic [ref=e55]:
+          - paragraph [ref=e56]:
+            - iframe [ref=e58]:
+              - generic [active] [ref=f3e1]:
+                - generic "YouTube Video Player" [ref=f3e3]
+                - generic [ref=f3e5]:
+                  - generic:
+                    - generic:
+                      - button "Play video" [ref=f3e10] [cursor=pointer]:
+                        - generic [ref=f3e13]:
+                          - img
+                      - button "Hide player controls" [ref=f3e14] [cursor=pointer]
+                      - generic [ref=f3e16]:
+                        - generic [ref=f3e21]:
+                          - generic [ref=f3e22]:
+                            - 'link "Highlevel''s Agent Studio: An Introduction" [ref=f3e23] [cursor=pointer]':
+                              - /url: https://www.youtube.com/watch?v=43fSLVN1iIw
+                            - link "HighLevel" [ref=f3e24] [cursor=pointer]:
+                              - /url: /channel/UCXFiV4qDX5ipE-DQcsm1j4g
+                              - generic [ref=f3e25]: HighLevel
+                          - generic [ref=f3e26]:
+                            - button "thumbnail-image" [ref=f3e27] [cursor=pointer]:
+                              - img "thumbnail-image" [ref=f3e28]
+                            - generic [ref=f3e30]:
+                              - generic: HighLevel
+                              - generic: 91.6K subscribers
+                        - generic [ref=f3e31]:
+                          - button "Share" [ref=f3e34] [cursor=pointer]:
+                            - generic [ref=f3e38]:
+                              - img
+                          - link "Watch on YouTube" [ref=f3e45] [cursor=pointer]:
+                            - /url: https://www.youtube.com/watch?v=43fSLVN1iIw
+                            - generic [ref=f3e48]:
+                              - text: Watch on
+                              - img [ref=f3e50]:
+                                - generic [ref=f3e52]:
+                                  - img
+          - paragraph [ref=e59]
+          - paragraph [ref=e60]: Agent Studio is HighLevel’s no-code/low-code platform that makes it easy to design, manage, and deploy AI-driven agents. With an intuitive drag-and-drop builder, powerful tool nodes, and flexible deployment options, Agent Studio empowers you to create intelligent agents without needing advanced technical skills. Whether you’re building conversation flows, connecting APIs, or attaching knowledge bases, Agent Studio helps you launch AI solutions quickly and reliably.
+          - paragraph [ref=e61]
+          - paragraph [ref=e62]:
+            - strong [ref=e63]: TABLE OF CONTENTS
+          - list [ref=e64]:
+            - listitem [ref=e65]:
+              - link "What is Agent Studio?" [ref=e66] [cursor=pointer]:
+                - /url: "#What-is-Agent-Studio?"
+            - listitem [ref=e67]:
+              - link "Key Benefits of Agent Studio" [ref=e68] [cursor=pointer]:
+                - /url: "#Key-Benefits-of-Agent-Studio"
+            - listitem [ref=e69]:
+              - link "Drag-and-Drop Agent Builder" [ref=e70] [cursor=pointer]:
+                - /url: "#Drag-and-Drop-Agent-Builder"
+            - listitem [ref=e71]:
+              - link "Tool Nodes" [ref=e72] [cursor=pointer]:
+                - /url: "#Tool-Nodes"
+            - listitem [ref=e73]:
+              - link "Logic & Flow Control" [ref=e74] [cursor=pointer]:
+                - /url: "#Logic-&-Flow-Control"
+            - listitem [ref=e75]:
+              - link "Version Control" [ref=e76] [cursor=pointer]:
+                - /url: "#Version-Control"
+            - listitem [ref=e77]:
+              - link "Export & Import Agents" [ref=e78] [cursor=pointer]:
+                - /url: "#Export-&-Import-Agents"
+            - listitem [ref=e79]:
+              - link "Test Tab" [ref=e80] [cursor=pointer]:
+                - /url: "#Test-Tab"
+            - listitem [ref=e81]:
+              - link "API Access" [ref=e82] [cursor=pointer]:
+                - /url: "#API-Access"
+            - listitem [ref=e83]:
+              - link "How To Setup Agent Studio" [ref=e84] [cursor=pointer]:
+                - /url: "#How-To-Setup-Agent-Studio"
+            - listitem [ref=e85]:
+              - link "Frequently Asked Questions" [ref=e86] [cursor=pointer]:
+                - /url: "#Frequently-Asked-Questions"
+            - listitem [ref=e87]:
+              - link "Related Articles" [ref=e88] [cursor=pointer]:
+                - /url: "#Related-Articles"
+          - separator [ref=e89]
+          - heading [level=1] [ref=e90]:
+            - iframe [ref=e92]:
+              - generic [active] [ref=f4e1]:
+                - generic "YouTube Video Player" [ref=f4e3]
+                - generic [ref=f4e5]:
+                  - generic:
+                    - generic:
+                      - button "Play video" [ref=f4e10] [cursor=pointer]
+                      - button "Hide player controls" [ref=f4e12] [cursor=pointer]
+                      - generic [ref=f4e14]:
+                        - generic [ref=f4e19]:
+                          - generic [ref=f4e20]:
+                            - 'link "How To Build AI Agents with HighLevel''s Agent Studio: A Detailed Overview" [ref=f4e21] [cursor=pointer]':
+                              - /url: https://www.youtube.com/watch?v=kffk-zdHGHg
+                            - link "HighLevel" [ref=f4e22] [cursor=pointer]:
+                              - /url: /channel/UCXFiV4qDX5ipE-DQcsm1j4g
+                              - generic [ref=f4e23]: HighLevel
+                          - generic [ref=f4e24]:
+                            - button [ref=f4e25] [cursor=pointer]
+                            - generic [ref=f4e27]:
+                              - generic: HighLevel
+                              - generic: 91.6K subscribers
+                        - generic [ref=f4e28]:
+                          - button "Share" [ref=f4e31] [cursor=pointer]:
+                            - generic [ref=f4e35]:
+                              - img
+                          - link "Watch on YouTube" [ref=f4e42] [cursor=pointer]:
+                            - /url: https://www.youtube.com/watch?v=kffk-zdHGHg
+                            - generic [ref=f4e45]:
+                              - text: Watch on
+                              - img [ref=f4e47]:
+                                - generic [ref=f4e49]:
+                                  - img
+          - separator [ref=e93]
+          - paragraph
+          - heading "What is Agent Studio?" [level=1] [ref=e94]:
+            - strong [ref=e95]: What is Agent Studio?
+          - paragraph [ref=e96]
+          - paragraph [ref=e97]: Agent Studio is a visual platform in HighLevel for creating AI-powered agents. It combines drag-and-drop workflows, versatile tool nodes, and seamless integrations so you can design agents that respond intelligently, automate processes, and connect with external data sources.
+          - paragraph [ref=e98]
+          - paragraph [ref=e99]: Agent Studio provides the tools needed to create robust agents that can support customers, streamline operations, and integrate into your existing systems.
+          - heading [level=2] [ref=e100]
+          - generic [ref=e101]: "Note: Agent Studio is currently only available for agency admins and agency users."
+          - paragraph [ref=e102]
+          - heading "Key Benefits of Agent Studio" [level=2] [ref=e103]:
+            - strong [ref=e104]: Key Benefits of Agent Studio
+          - paragraph [ref=e105]
+          - paragraph [ref=e106]: Agent Studio is designed to make building AI agents simple, powerful, and adaptable for real-world use cases.
+          - list [ref=e107]:
+            - listitem [ref=e108]:
+              - paragraph [ref=e109]:
+                - strong [ref=e111]: Drag-and-drop builder
+                - text: ": Create workflows quickly with an intuitive visual canvas."
+            - listitem [ref=e112]:
+              - paragraph [ref=e113]:
+                - strong [ref=e115]: Versatile tool nodes
+                - text: ": Add intelligence, knowledge, and integrations with dedicated node types."
+            - listitem [ref=e116]:
+              - paragraph [ref=e117]:
+                - strong [ref=e119]: Logic and flow control
+                - text: ": Manage branching, conditions, and variable handling for smarter automation."
+            - listitem [ref=e120]:
+              - paragraph [ref=e121]:
+                - strong [ref=e123]: Version control
+                - text: ": Safely develop, test, and deploy agents with structured lifecycle stages."
+            - listitem [ref=e124]:
+              - paragraph [ref=e125]:
+                - strong [ref=e127]: Built-in testing
+                - text: ": Validate agent performance before deploying to production."
+            - listitem [ref=e128]:
+              - paragraph [ref=e129]:
+                - strong [ref=e131]: Integration flexibility
+                - text: ": Connect to APIs, knowledge bases, and the web for dynamic, context-aware responses."
+            - listitem [ref=e132]:
+              - paragraph [ref=e133]:
+                - strong [ref=e135]: Export/import capabilities
+                - text: ": Easily share, back up, or migrate agents."
+            - listitem [ref=e136]:
+              - paragraph [ref=e137]:
+                - strong [ref=e139]: API access
+                - text: ": Run agents programmatically to fit within existing workflows."
+          - heading "Drag-and-Drop Agent Builder" [level=2] [ref=e140]:
+            - strong [ref=e141]: Drag-and-Drop Agent Builder
+          - paragraph [ref=e142]
+          - paragraph [ref=e143]: The drag-and-drop builder provides a visual way to create and manage your AI agent workflows. By connecting nodes and setting flow conditions, you can design complex processes with ease.
+          - paragraph [ref=e144]
+          - paragraph [ref=e145]: "This builder allows you to:"
+          - list [ref=e146]:
+            - listitem [ref=e147]:
+              - paragraph [ref=e148]: Connect tool nodes for logic, data, and intelligence.
+            - listitem [ref=e149]:
+              - paragraph [ref=e150]: Configure workflows visually without coding.
+            - listitem [ref=e151]:
+              - paragraph [ref=e152]: Manage runtime and global variables for dynamic responses.
+          - paragraph [ref=e153]
+          - paragraph [ref=e154]:
+            - emphasis [ref=e155]:
+              - img [ref=e156] [cursor=pointer]
+          - heading [level=2] [ref=e157]
+          - heading "Tool Nodes" [level=2] [ref=e158]:
+            - strong [ref=e159]: Tool Nodes
+          - paragraph [ref=e160]
+          - paragraph [ref=e161]: Tool nodes are the core building blocks of Agent Studio. Each node type adds specific functionality, enabling you to design agents that meet your unique needs.
+          - paragraph [ref=e162]
+          - heading "LLM Node" [level=3] [ref=e163]:
+            - strong [ref=e164]: LLM Node
+          - paragraph [ref=e165]
+          - paragraph [ref=e166]: The LLM node leverages advanced large language models to generate intelligent, context-aware responses. You can configure prompts, parameters, and output handling to suit your workflows.
+          - paragraph [ref=e167]
+          - heading "MCP Tool Node" [level=3] [ref=e168]:
+            - strong [ref=e169]: MCP Tool Node
+          - paragraph [ref=e170]
+          - paragraph [ref=e171]: The MCP tool node integrates external tools through the Model Context Protocol, extending your agent’s abilities. This is useful for accessing external data sources or triggering actions.
+          - paragraph [ref=e172]
+          - heading "API Tool Node" [level=3] [ref=e173]:
+            - strong [ref=e174]: API Tool Node
+          - paragraph [ref=e175]
+          - paragraph [ref=e176]: The API tool node connects directly to third-party services by sending and receiving data via APIs. This allows your agent to interact with outside systems dynamically.
+          - paragraph [ref=e177]
+          - heading "Knowledge Base Tool Node" [level=3] [ref=e178]:
+            - strong [ref=e179]: Knowledge Base Tool Node
+          - paragraph [ref=e180]
+          - paragraph [ref=e181]: Attach a knowledge base to your agent so it can respond based on uploaded documents or stored information. This ensures accurate and consistent answers.
+          - paragraph [ref=e182]
+          - heading "Web Search Tool Node" [level=3] [ref=e183]:
+            - strong [ref=e184]: Web Search Tool Node
+          - paragraph [ref=e185]
+          - paragraph [ref=e186]: Allow your agent to retrieve the latest information from the internet. This keeps your agent’s responses fresh, relevant, and accurate.
+          - paragraph [ref=e187]
+          - heading [level=2] [ref=e188]
+          - heading "Logic & Flow Control" [level=2] [ref=e189]:
+            - strong [ref=e190]: Logic & Flow Control
+          - paragraph [ref=e191]
+          - paragraph [ref=e192]: Logic and flow control features allow your agent to handle complex scenarios and make decisions based on conditions.
+          - list [ref=e193]:
+            - listitem [ref=e194]:
+              - paragraph [ref=e195]:
+                - strong [ref=e197]: Branching via edge conditions
+                - text: ": Define different paths depending on variable values or input."
+            - listitem [ref=e198]:
+              - paragraph [ref=e199]:
+                - strong [ref=e201]: Variable management
+                - text: ": Create global, runtime, or input variables to ensure context-aware and flexible responses."
+          - paragraph [ref=e202]
+          - heading [level=2] [ref=e203]
+          - heading "Version Control" [level=2] [ref=e204]:
+            - strong [ref=e205]: Version Control
+          - paragraph [ref=e206]
+          - paragraph [ref=e207]: Agent Studio supports structured lifecycle management with Draft, Staging, and Production modes. This ensures that changes are tested before they go live, preventing disruptions in production.
+          - heading [level=2] [ref=e208]
+          - generic [ref=e209]:
+            - text: Agent Studio uses version management to help you test changes safely before they affect live conversations.
+            - strong [ref=e210]: "Staging:"
+            - text: Your work-in-progress version. Saving updates Staging without impacting live traffic.
+            - strong [ref=e211]: "Production:"
+            - text: "The live version that runs for real contacts. A Production version is created only when you **promote** a Staging version. For details on promoting, restoring, and working with multiple Production versions, see: Agent Studio Version Management (Staging, Production, Version History)."
+          - paragraph [ref=e212]
+          - paragraph [ref=e213]
+          - paragraph [ref=e214]
+          - paragraph [ref=e215]
+          - heading "Export & Import Agents" [level=2] [ref=e216]:
+            - strong [ref=e217]: Export & Import Agents
+          - paragraph [ref=e218]
+          - paragraph [ref=e219]: With export/import functionality, you can back up, share, or move agents between environments. This makes it easier to collaborate or migrate setups without rebuilding agents from scratch.
+          - heading [level=2] [ref=e220]
+          - heading "Test Tab" [level=2] [ref=e221]:
+            - strong [ref=e222]: Test Tab
+          - paragraph [ref=e223]
+          - paragraph [ref=e224]: The built-in Test Tab allows you to simulate and validate agent workflows before pushing them to production. This helps you identify errors, confirm logic paths, and refine your agent’s performance.
+          - paragraph [ref=e225]
+          - heading [level=2] [ref=e226]
+          - heading "API Access" [level=2] [ref=e227]:
+            - strong [ref=e228]: API Access
+          - paragraph [ref=e229]
+          - paragraph [ref=e230]: Agent Studio provides secure APIs so you can execute your agents programmatically. This makes it easy to embed agents into your existing systems or workflows.
+          - heading [level=2] [ref=e231]
+          - heading "How To Setup Agent Studio" [level=2] [ref=e232]:
+            - strong [ref=e233]: How To Setup Agent Studio
+          - paragraph [ref=e234]
+          - paragraph [ref=e235]: "Proper setup ensures you get the most from Agent Studio and its features. Follow these steps to get started:"
+          - list [ref=e236]:
+            - listitem [ref=e237]:
+              - paragraph [ref=e238]:
+                - text: Navigate to
+                - strong [ref=e239]: AI Agents
+                - text: ">"
+                - strong [ref=e241]: Agent Studio
+                - text: from your HighLevel dashboard.
+            - listitem [ref=e242]:
+              - paragraph [ref=e243]:
+                - text: Click
+                - strong [ref=e245]: Create Agent
+                - text: to open the drag-and-drop builder.
+                - img [ref=e246] [cursor=pointer]
+            - listitem [ref=e247]:
+              - paragraph [ref=e248]: Add tool nodes (LLM, MCP, API, Knowledge Base, or Web Search) to your workflow.
+            - listitem [ref=e249]:
+              - paragraph [ref=e250]: Connect nodes with edges to define logic paths.
+            - listitem [ref=e251]:
+              - paragraph [ref=e252]: Configure variables to pass data between nodes.
+            - listitem [ref=e253]:
+              - paragraph [ref=e254]:
+                - text: Use the
+                - strong [ref=e256]: Test Tab
+                - text: to validate your agent’s flow.
+            - listitem [ref=e257]:
+              - paragraph [ref=e258]:
+                - text: Save your agent to create/update the
+                - strong [ref=e259]: Staging version
+                - text: . When you are ready to go live,
+                - strong [ref=e260]: promote
+                - text: the Staging version to
+                - strong [ref=e261]: Production
+                - text: .
+            - listitem [ref=e262]:
+              - paragraph [ref=e263]: (Optional) Export or share your agent if needed.
+            - listitem [ref=e264]:
+              - paragraph [ref=e265]: Use API Access to run agents programmatically.
+          - paragraph [ref=e266]
+          - separator [ref=e267]
+          - heading "Frequently Asked Questions" [level=2] [ref=e268]:
+            - strong [ref=e269]: Frequently Asked Questions
+          - paragraph [ref=e270]
+          - paragraph [ref=e271]:
+            - strong [ref=e272]: "Q: How does Agent Studio differ from Conversation AI?"
+          - paragraph [ref=e273]: "A: Agent Studio provides a visual builder with multiple node types, enabling more complex workflows and integrations compared to Conversation AI."
+          - paragraph [ref=e274]
+          - paragraph [ref=e275]:
+            - strong [ref=e276]: "Q: Can I use my own documents in Agent Studio?"
+          - paragraph [ref=e277]: "A: Yes, you can attach a knowledge base with your uploaded documents, making your agent capable of delivering precise answers."
+          - paragraph [ref=e278]
+          - paragraph [ref=e279]:
+            - strong [ref=e280]: "Q: What is MCP, and why would I use it?"
+          - paragraph [ref=e281]: "A: MCP (Model Context Protocol) allows integration with external tools, expanding your agent’s functionality beyond standard nodes."
+          - paragraph [ref=e282]
+          - paragraph [ref=e283]:
+            - strong [ref=e284]: "Q: Is version control mandatory when creating agents?"
+          - paragraph [ref=e285]: "A: While not mandatory, version control is recommended to safely test and stage agents before deploying them to production."
+          - paragraph [ref=e286]
+          - paragraph [ref=e287]:
+            - strong [ref=e288]: "Q: Can I migrate agents between accounts?"
+          - paragraph [ref=e289]: "A: Yes, the export/import functionality allows you to share or move agents between environments."
+          - paragraph [ref=e290]
+          - paragraph [ref=e291]:
+            - strong [ref=e292]: "Q: How do I test my agent before going live?"
+          - paragraph [ref=e293]: "A: Use the built-in Test Tab to run simulations and validate your agent’s workflow."
+          - paragraph [ref=e294]
+          - paragraph [ref=e295]:
+            - strong [ref=e296]: "Q: Who can access Agent Studio in HighLevel?"
+          - paragraph [ref=e297]: "A: Access depends on your account permissions. Agency admins and users with appropriate roles can build and manage agents."
+          - paragraph [ref=e298]
+          - paragraph [ref=e299]:
+            - strong [ref=e300]: "Q: Does Agent Studio support API integrations?"
+          - paragraph [ref=e301]: "A: Yes, you can connect external APIs via the API tool node or execute your agent through secure API access."
+          - separator [ref=e302]
+          - heading "Related Articles" [level=3] [ref=e303]:
+            - strong [ref=e304]: Related Articles
+          - list [ref=e305]:
+            - listitem [ref=e306]:
+              - paragraph [ref=e307]:
+                - link "AI Employee Overview" [ref=e308] [cursor=pointer]:
+                  - /url: https://help.gohighlevel.com/support/solutions/articles/155000003906-ai-employee-overview
+            - listitem [ref=e309]:
+              - paragraph [ref=e310]:
+                - link "Setting Up Conversation AI" [ref=e311] [cursor=pointer]:
+                  - /url: https://help.gohighlevel.com/support/solutions/articles/155000004401-setting-up-conversation-ai
+            - listitem [ref=e312]:
+              - paragraph [ref=e313]:
+                - link "Getting Started with Reviews AI Agents" [ref=e314] [cursor=pointer]:
+                  - /url: https://help.gohighlevel.com/support/solutions/articles/155000005156-getting-started-with-reviews-ai-agents
+            - listitem [ref=e315]:
+              - paragraph [ref=e316]:
+                - link "Knowledge Base Integration for Voice-AI Agents" [ref=e317] [cursor=pointer]:
+                  - /url: https://help.gohighlevel.com/support/solutions/articles/155000005266-knowledge-base-integration-for-voice-ai-agents
+            - listitem [ref=e318]:
+              - paragraph [ref=e319]:
+                - link "How to Use the HighLevel MCP Server" [ref=e320] [cursor=pointer]:
+                  - /url: https://help.gohighlevel.com/support/solutions/articles/155000005741-how-to-use-the-highlevel-mcp-server
+        - generic [ref=e322]:
+          - paragraph [ref=e324]: Was this article helpful?
+          - generic [ref=e325]:
+            - button " No" [ref=e326] [cursor=pointer]:
+              - generic [ref=e327]: 
+              - text: "No"
+            - button " Yes" [ref=e328] [cursor=pointer]:
+              - generic [ref=e329]: 
+              - text: "Yes"
+      - complementary [ref=e331]:
+        - link "Print" [ref=e333] [cursor=pointer]:
+          - /url: javascript:print()
+          - generic [ref=e334]: 
+          - text: Print
+        - generic [ref=e335]:
+          - heading "Articles in this Folder" [level=2] [ref=e336]
+          - list [ref=e337]:
+            - listitem [ref=e338]:
+              - link " How to Use the AI Agent Studio in HighLevel" [ref=e339] [cursor=pointer]:
+                - /url: /support/solutions/articles/155000006058-how-to-use-the-ai-agent-studio-in-highlevel
+            - listitem [ref=e340]:
+              - link " How to Set Up Agent Studio Triggers for Real-Time Starts" [ref=e341] [cursor=pointer]:
+                - /url: /support/solutions/articles/155000007310-how-to-set-up-agent-studio-triggers-for-real-time-starts
+            - listitem [ref=e342]:
+              - 'link " Agent Studio Template Library: Build AI Agents Faster with Reusable Templates" [ref=e343] [cursor=pointer]':
+                - /url: /support/solutions/articles/155000007318-agent-studio-template-library-build-ai-agents-faster-with-reusable-templates
+            - listitem [ref=e344]:
+              - link " Agent Studio Overview" [ref=e345] [cursor=pointer]:
+                - /url: /support/solutions/articles/155000007393-agent-studio-overview
+            - listitem [ref=e346]:
+              - link " Agent Studio - Router Tool (AI & Conditional Router)" [ref=e347] [cursor=pointer]:
+                - /url: /support/solutions/articles/155000007404-agent-studio-router-tool-ai-conditional-router-
+            - listitem [ref=e348]:
+              - link " How to Create and Manage Folders in Agent Studio" [ref=e349] [cursor=pointer]:
+                - /url: /support/solutions/articles/155000007417-how-to-create-and-manage-folders-in-agent-studio
+        - generic [ref=e350]:
+          - heading "Related Articles" [level=2] [ref=e351]
+          - list [ref=e352]:
+            - listitem [ref=e353]:
+              - link " How to Use Public APIs in Agent Studio" [ref=e354] [cursor=pointer]:
+                - /url: /support/solutions/articles/155000007515-how-to-use-public-apis-in-agent-studio
+            - listitem [ref=e355]:
+              - link " How to Set Up Agent Studio Triggers for Real-Time Starts" [ref=e356] [cursor=pointer]:
+                - /url: /support/solutions/articles/155000007310-how-to-set-up-agent-studio-triggers-for-real-time-starts
+            - listitem [ref=e357]:
+              - link " Ask AI + Agent Studio Integration" [ref=e358] [cursor=pointer]:
+                - /url: /support/solutions/articles/155000006677-ask-ai-agent-studio-integration
+            - listitem [ref=e359]:
+              - link " How to Clone and Share Agent Studio Agents Using Snapshots" [ref=e360] [cursor=pointer]:
+                - /url: /support/solutions/articles/155000007504-how-to-clone-and-share-agent-studio-agents-using-snapshots
+            - listitem [ref=e361]:
+              - link " How to Use Brand Voice and Brand Kit in Agent Studio" [ref=e362] [cursor=pointer]:
+                - /url: /support/solutions/articles/155000007510-how-to-use-brand-voice-and-brand-kit-in-agent-studio
+            - listitem [ref=e363]:
+              - link " Workflow Action - Invoke Agent Studio Agent" [ref=e364] [cursor=pointer]:
+                - /url: /support/solutions/articles/155000007402-workflow-action-invoke-agent-studio-agent
+    - text:   
+  - contentinfo [ref=e365]:
+    - navigation [ref=e366]:
+      - link "Home" [ref=e367] [cursor=pointer]:
+        - /url: /support/home
+      - link "Knowledge base" [ref=e368] [cursor=pointer]:
+        - /url: /support/solutions

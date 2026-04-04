@@ -124,10 +124,14 @@ export class PlaywrightMcpClientReal implements IMcpClient {
 
       this.logger.info('Starting Playwright MCP server', { args });
 
+      const command = 'npx';
+      const commandArgs = ['@playwright/mcp@latest', ...args];
+      this.logger.info('Spawning Playwright MCP process', { command, commandArgs });
+
       // Create transport - spawns the MCP server
       this.transport = new StdioClientTransport({
-        command: 'npx',
-        args: ['@playwright/mcp@latest', ...args],
+        command,
+        args: commandArgs,
       });
 
       // Create MCP client

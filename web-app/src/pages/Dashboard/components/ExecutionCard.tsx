@@ -89,15 +89,15 @@ export function ExecutionCard({
   const getStatusStyles = () => {
     switch (execution.status) {
       case 'passed':
-        return 'border-l-4 border-l-green-500 bg-green-50/50 dark:bg-green-950/20';
+        return 'border-l-4 border-l-green-500 bg-green-50/30 dark:bg-green-950/40';
       case 'failed':
-        return 'border-l-4 border-l-red-500 bg-red-50/50 dark:bg-red-950/20';
+        return 'border-l-4 border-l-red-500 bg-red-50/30 dark:bg-red-950/40';
       case 'running':
-        return 'border-l-4 border-l-blue-500 bg-blue-50/50 dark:bg-blue-950/20';
+        return 'border-l-4 border-l-blue-500 bg-blue-50/30 dark:bg-blue-950/40';
       case 'pending':
-        return 'border-l-4 border-l-yellow-500 bg-yellow-50/50 dark:bg-yellow-950/20';
+        return 'border-l-4 border-l-yellow-500 bg-yellow-50/30 dark:bg-yellow-950/40';
       default:
-        return 'border-l-4 border-l-gray-400 bg-gray-50/50 dark:bg-gray-800/50';
+        return 'border-l-4 border-l-gray-400 bg-gray-50/30 dark:bg-gray-800/40';
     }
   };
 
@@ -143,11 +143,11 @@ export function ExecutionCard({
       )}
     >
       {/* Header */}
-      <div className="flex items-start justify-between">
+      <div className="flex items-start justify-between gap-3">
         <div className="min-w-0 flex-1">
           <div className="flex items-center gap-2">
             <StatusBadge status={execution.status} size="sm" />
-            <span className="text-xs text-muted-foreground">
+            <span className="text-xs text-muted-foreground whitespace-nowrap">
               {formatRelativeTime(execution.startedAt)}
             </span>
           </div>
@@ -157,7 +157,7 @@ export function ExecutionCard({
         </div>
 
         {/* Actions Menu */}
-        <div className="relative" ref={menuRef}>
+        <div className="relative flex-shrink-0" ref={menuRef}>
           <button
             onClick={() => setMenuOpen(!menuOpen)}
             className="rounded-md p-1.5 text-muted-foreground hover:bg-muted hover:text-foreground"
@@ -167,7 +167,7 @@ export function ExecutionCard({
           </button>
 
           {menuOpen && (
-            <div className="absolute right-0 top-full z-10 mt-1 w-36 rounded-md border bg-popover py-1 shadow-lg">
+            <div className="absolute right-0 bottom-full z-50 mb-2 w-36 rounded-md border bg-popover py-1 shadow-lg">
               {onView && (
                 <button
                   onClick={() => {
@@ -210,45 +210,55 @@ export function ExecutionCard({
       </div>
 
       {/* Stats */}
-      <div className="mt-4 grid grid-cols-3 gap-4 border-t pt-4">
-        <div className="text-center">
-          <div className="flex items-center justify-center gap-1 text-muted-foreground">
-            <FileText className="h-4 w-4" />
+      <div className="mt-4 space-y-4">
+        <div className="border-t pt-4">
+          <div className="grid grid-cols-3 gap-4">
+            <div className="flex flex-col items-center space-y-2 rounded-md bg-muted/50 p-3">
+              <div className="flex items-center justify-center text-muted-foreground">
+                <FileText className="h-5 w-5" />
+              </div>
+              <div className="text-center">
+                <p className="text-lg font-semibold text-foreground">
+                  {execution.scenarioCount}
+                </p>
+                <p className="text-xs text-muted-foreground">Scenarios</p>
+              </div>
+            </div>
+            <div className="flex flex-col items-center space-y-2 rounded-md bg-green-100/50 dark:bg-green-950/30 p-3">
+              <div className="flex items-center justify-center text-green-600">
+                <CheckCircle className="h-5 w-5" />
+              </div>
+              <div className="text-center">
+                <p className="text-lg font-semibold text-green-600">
+                  {execution.passedCount}
+                </p>
+                <p className="text-xs text-muted-foreground">Passed</p>
+              </div>
+            </div>
+            <div className="flex flex-col items-center space-y-2 rounded-md bg-red-100/50 dark:bg-red-950/30 p-3">
+              <div className="flex items-center justify-center text-red-600">
+                <XCircle className="h-5 w-5" />
+              </div>
+              <div className="text-center">
+                <p className="text-lg font-semibold text-red-600">
+                  {execution.failedCount}
+                </p>
+                <p className="text-xs text-muted-foreground">Failed</p>
+              </div>
+            </div>
           </div>
-          <p className="mt-1 text-lg font-semibold text-foreground">
-            {execution.scenarioCount}
-          </p>
-          <p className="text-xs text-muted-foreground">Scenarios</p>
         </div>
-        <div className="text-center">
-          <div className="flex items-center justify-center gap-1 text-green-600">
-            <CheckCircle className="h-4 w-4" />
-          </div>
-          <p className="mt-1 text-lg font-semibold text-green-600">
-            {execution.passedCount}
-          </p>
-          <p className="text-xs text-muted-foreground">Passed</p>
-        </div>
-        <div className="text-center">
-          <div className="flex items-center justify-center gap-1 text-red-600">
-            <XCircle className="h-4 w-4" />
-          </div>
-          <p className="mt-1 text-lg font-semibold text-red-600">
-            {execution.failedCount}
-          </p>
-          <p className="text-xs text-muted-foreground">Failed</p>
-        </div>
-      </div>
 
-      {/* Footer */}
-      <div className="mt-4 flex items-center justify-between border-t pt-4">
-        <div className="flex items-center gap-2 text-sm text-muted-foreground">
-          <Clock className="h-4 w-4" />
-          {execution.duration ? formatDuration(execution.duration) : '—'}
-        </div>
-        <div className="flex items-center gap-1">
-          <span className="text-sm font-medium text-foreground">{passRate}%</span>
-          <span className="text-xs text-muted-foreground">pass rate</span>
+        {/* Footer */}
+        <div className="flex items-center justify-between border-t pt-4">
+          <div className="flex items-center gap-2 text-sm text-muted-foreground">
+            <Clock className="h-4 w-4" />
+            <span>{execution.duration ? formatDuration(execution.duration) : '—'}</span>
+          </div>
+          <div className="flex items-center gap-1">
+            <span className="text-sm font-medium text-foreground">{passRate}%</span>
+            <span className="text-xs text-muted-foreground">pass rate</span>
+          </div>
         </div>
       </div>
 
